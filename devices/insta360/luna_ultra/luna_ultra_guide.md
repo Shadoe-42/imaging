@@ -1,0 +1,286 @@
+---
+title: Insta360 Luna Ultra
+maker: Insta360 (Arashi Vision Inc.)
+device_type: gimbal camera
+manual: Luna Ultra User Manual, v1.1 (PDF built June 2026)
+page_offset: printed page = PDF page minus 3
+firmware_documented: unknown. Manual v1.1 matches the original firmware. Creator reports newer firmware changed the zoom range (see Bench log)
+status: draft
+---
+
+# Insta360 Luna Ultra
+
+A pocketable camera on a three-axis mechanical gimbal, with two lenses and a detachable touchscreen that doubles as a remote. Page references like `[M p.8]` use the manual's printed page numbers. Source tags are defined in `../../../tooling/verification.md`.
+
+## Known gaps
+
+The manual has **no specification table**. It does not state sensor size, resolutions, frame rates, bitrates, ISO or shutter ranges, or raw support. Specs in this guide come from the manual where it speaks, from Insta360's own support page where it does not `[S]`, and from third-party coverage where neither does `[T] ⚠️`.
+
+## Test list
+
+Bench results from the creator are dated in the Bench log at the end of this guide. Items below are either resolved or still waiting.
+
+1. **Zoom ceiling. Resolved.** The manual says 12x `[M p.8]`. The creator reports current firmware allows 1 to 15x and original firmware allowed 1 to 12x `[B]`. The manual predates the change. Record the firmware version that introduced it.
+2. **Resolutions and frame rates. Partly resolved.** 8K at 30 fps is confirmed `[B]`. The rest of the list is not in the manual or the support spec page. Read the full list from the swipe-up menu and record it here.
+3. **Raw stills.** Manual is silent. One review lists raw at about 9 MP `[T] ⚠️`.
+4. **Defaults.** The manual does not state the default for Beauty Mode, Filters, gimbal mode, or follow speed.
+5. **Factory reset.** Not documented. The creator will run the reset ritual at the camera and record what Settings offers.
+6. **Two Mic Pro transmitters direct to the Luna. Partly resolved.** Both connect over Bluetooth without issue `[B]`. Still to record: whether they land on separate channels or a mix, and how they behave at distance.
+7. **Firmware version.** Not yet recorded. Record it and the date at the next session.
+8. **Anker 5K power bank.** The camera charges at up to 15 V / 3 A `[M p.5]`. Whether that bank supplies that, and how fast it charges, is untested.
+9. **Built-in audio sync.** Named in the Audio Settings list `[M p.13]` but never explained.
+
+---
+
+## 1. Lineage
+
+*Facts in this section come from general background knowledge, not from the manual, and are unchecked until reviewed* ⚠️
+
+The idea of decoupling a camera from the operator's body goes back to Garrett Brown's Steadicam in the 1970s, which let a person walk while the picture stayed level. A handheld gimbal does the same job with motors and sensors instead of a spring-loaded arm, and the Luna Ultra shrinks it to something that fits in a jacket pocket.
+
+The category that made that practical for ordinary shooters was the pocket gimbal camera, most visibly DJI's Osmo Pocket line, which put a small sensor and a three-axis gimbal into one handle. Insta360 came to this category from a different direction. The company made its name on 360-degree cameras and tiny wearable action cameras, and the Luna series is its entry into the gimbal space. Insta360's own support page gives the Luna Ultra a release date of June 10, 2026 `[S]`.
+
+The optics carry Leica branding. The manual confirms Leica color profiles exist as a filter option, and notes they do not support intensity adjustment `[M p.14]`. Launch coverage describes the lenses as Leica co-engineered `[T] ⚠️`. For a shooter, the practical meaning is that the in-camera look is a designed color rendering, not just a neutral capture, which makes the Baseline State section below more important, not less.
+
+## 2. Baseline State
+
+The Luna Ultra shapes the image through a long list of silent settings. Most of them are one swipe or one accidental button press away. Run this inventory before any shoot that matters.
+
+| Setting | Where it lives | What it does to the image | Default | Source |
+|---|---|---|---|---|
+| Color Mode | Swipe left from right edge, Pro mode | Standard, Dolby Vision, or 10-bit I-Log. I-Log gives wider grading room but needs post-production grading | not stated | `[M p.14]` |
+| Beauty Mode | Image Settings | In-camera face smoothing and tone adjustment | not stated | `[M p.14]` |
+| Filters | Image Settings; right custom button | Applies a color profile with adjustable intensity. Leica profiles cannot be adjusted | not stated | `[M p.14]` |
+| Right custom button, short press | Custom Button Settings | Switches filters. Easy to press by accident | Switch filters | `[M p.9]` |
+| Left custom button, short press | Custom Button Settings | Flips the gimbal 180 degrees | Flip gimbal | `[M p.8]` |
+| Left custom button, double press | Custom Button Settings | Starts a 360 Panorama | 360 Panorama | `[M p.8]` |
+| Exposure, ISO, shutter | Image Settings, Pro mode | Some parameters can be auto while others are manual, so the camera can be in a mixed state | not stated | `[M p.15]` |
+| Metering | Image Settings | Face Priority sets brightness from faces. Matrix balances the whole frame | not stated | `[M p.15]` |
+| White Balance | Image Settings | Fixed color temperature or auto | not stated | `[M p.15]` |
+| Focus Mode | Image Settings | AF-C, AF-S, or Product Showcase | not stated | `[M p.15]` |
+| Breathing Compensation | Image Settings | Holds image magnification steady while focusing | not stated | `[M p.15]` |
+| Aspect ratio | Swipe up from bottom | 16:9, 2.35:1, or 1:1 in landscape. 9:16 or 1:1 in portrait | 16:9 / 9:16 | `[M p.13]` |
+| Shooting orientation | Shortcut menu | Landscape, Portrait, or Adaptive. Adaptive means screen rotation changes the capture | not stated | `[M p.12]` |
+| Gimbal mode | Shortcut menu | Roll Lock, Roll and Tilt Lock, FPV, or FPV-V. Changes the feel of every shot | not stated | `[M p.17]` |
+| Gimbal follow speed | Gimbal Mode page | Slow, Medium, or Fast | not stated | `[M p.17]` |
+| Storage target | Shortcut menu, swipe left | Internal 47 GB or microSD. Decides where files land | not stated | `[M p.4]`, `[M p.12]` |
+| Audio device | Audio Settings | Built-in mics or an external device | not stated | `[M p.13]` |
+| Quick Capture | Shortcut menu | What wakes the camera from off, and which mode it uses | not stated | `[M p.13]` |
+| Wide-Angle Lens attached | Physical | Expands field of view to 108 degrees | off | `[M p.28]` |
+| ND or Black Mist filter attached | Physical | Cuts light or softens highlights. Magnetic, so easy to forget | off | `[M p.28]` |
+| Wind Guard clean | Physical | Debris can affect noise reduction | n/a | `[M p.34]` |
+
+The manual documents **no factory reset** `[M]`, and the word "default" appears only for the button assignments and aspect ratios. Do not assume the camera returns to a known state on its own. The creator will check Settings for a reset at the camera and record the result here.
+
+### Reset ritual
+
+Run in this order before a shoot that matters:
+
+1. **Physical.** Wipe the lens. Check the Wind Guard. Confirm whether the wide-angle lens, ND filter, or Black Mist filter is on, and that it is what you intend. The Wind Guard is a small part, so keep it clear of children `[M p.37]`.
+2. **Shortcut menu** (swipe down from top). Storage Management, Shooting Orientation, Gimbal Mode and follow speed, Audio Settings, Wireless Mic, Custom Button Settings, Quick Capture.
+3. **Image Settings** (swipe left from right edge). Basic or Pro. Beauty Mode off. Filter off unless intended. Color Mode on purpose. White Balance. Metering. Focus Mode.
+4. **Shooting specs** (swipe up from bottom). Orientation, aspect ratio, resolution, frame rate.
+5. **Archive the look.** Shoot a short clip, then use QR Color Share to save the parameters as a poster `[M p.19-20]`. That is the closest thing the manual offers to saving a baseline, and it also lets you recall the exact settings of a shot you liked.
+
+## 3. Quick Start
+
+Get from the box to a stabilized first shot. The camera must be activated through the Insta360 app before first use `[M p.4]`.
+
+1. Charge it. Use the included USB-C cable. It fast-charges with PD, QC, and DCP up to 15 V / 3 A `[M p.5]`. If it will not power on the first time, charge for at least 10 minutes first `[M p.5]`. After a hard shoot, let it cool before charging, and keep it out of a hot parked car `[M p.35]`.
+2. Install the Insta360 app on your phone and keep Bluetooth and Wi-Fi on. Power on the camera by rotating the screen horizontal, or by holding the Shutter Button for 1 second `[M p.4]`.
+3. Follow the app prompts to connect and activate `[M p.5]`.
+4. Hold the camera steady and let the gimbal finish its power-on movement. The manual requires the gimbal to be able to rotate freely at startup `[M p.36]`. Do not force the motors by hand while the camera is off. If a lock slips, power on and off again and the gimbal recenters `[M p.2]`.
+5. On the shooting page, leave everything on default, then check the Baseline State table for anything you want changed.
+6. Press the Shutter Button once to start recording and once to stop `[M p.8]`.
+7. Review the clip in the album by swiping right from the left edge `[M p.14]`.
+
+**Convention worth knowing early:** rotating the screen to vertical while on the Home Page powers the camera off `[M p.5]`. On other pages it only changes the interface orientation. The screen is a power control, not just a display.
+
+## 4. Key Specifications
+
+| Spec | Value | Source |
+|---|---|---|
+| Release date | June 10, 2026 | `[S]` |
+| Dimensions | 52.4 x 169.9 x 38.5 mm (2.06 x 6.69 x 1.52 in) | `[S]` |
+| Weight | 233 g (Cosmic Black), 235 g (Stellar White) | `[S]` |
+| Sensors | Main 1-inch. Telephoto 1/1.3-inch | `[S]` |
+| Sensor effective pixels | About 50 MP (8192 x 6144) | `[S]` |
+| Aperture | Main f/1.8. Telephoto f/2.0. Fixed, no variable aperture | `[S]` |
+| Focal length, 35mm equivalent | Main 20 mm. Telephoto 60 mm | `[S]` |
+| Minimum focus distance | Main 9 cm. Telephoto 15 cm | `[S]` |
+| Zoom | 1 to 15x on current firmware. 1 to 12x on original firmware, which the manual describes | `[B]` / `[M p.8]` |
+| Max video | 8K at 30 fps `[B]`. 4K up to 120 fps and 1080p up to 240 fps are from coverage | `[B]` / `[T]` ⚠️ for the lower modes |
+| Shooting modes | Video, PureVideo, Slow Motion, Timelapse, TimeShift, Panorama, Photo | `[M p.16-17]` |
+| Color modes | Standard, Dolby Vision, 10-bit I-Log | `[M p.14]` |
+| Aspect ratios | 16:9, 2.35:1, 1:1 landscape. 9:16, 1:1 portrait | `[M p.13]` |
+| Stills | UltraPhoto and 200 MP Scenic Panorama named in the manual. 37 MP and 200 MP figures from coverage | `[M p.16-17]` / `[T]` ⚠️ |
+| Gimbal modes | Roll Lock, Roll and Tilt Lock, FPV, FPV-V | `[M p.17]` |
+| Gimbal controllable range | Pan -57 to 235 deg. Pitch -57 to 120 deg. Roll -50 to 50 deg | `[S]` |
+| Gimbal max control speed | 210 deg per second | `[S]` |
+| Touchscreen | 2.0 in OLED, 318 x 564, 1000 nits, 60 Hz | `[S]` |
+| Detachable remote preview range | Up to 20 m (66 ft), open and interference-free | `[M p.21]`, `[M p.36]` |
+| Microphones | 4 total: 3 on the main unit, 1 on the remote | `[S]` |
+| Battery | 1550 mAh main unit. 210 mAh remote | `[S]` |
+| Battery life | 240 min at 1080p24, screen off, Wi-Fi off, 25 C | `[S]` |
+| Charging | 80% in about 23 min, 100% in about 38 min at 15 V / 3 A | `[M p.5]`, `[S]` |
+| Storage | 47 GB internal. microSD up to 2 TB (Lexar and SanDisk) | `[M p.4]`, `[S]` |
+| Connectivity | USB-C 3.0. Wi-Fi 6 on the main unit. Bluetooth BR/EDR/BLE | `[S]` |
+| Operating temperature | 0 to 40 C (32 to 104 F) | `[M p.35]` |
+| Water and dust | Not waterproof, splashproof, or dustproof | `[M p.35]`, `[S]` |
+| Wide-angle lens | Expands field of view to 108 degrees | `[M p.28]` |
+| ND filter set (Insta360) | ND4, ND16, ND64 | `[M p.28]` |
+
+## 5. Essential Parameters
+
+**Exposure.** Basic mode gives you one exposure control. Pro mode adds ISO and shutter speed and lets you mix automatic and manual, for example fixing the shutter for motion rendering while letting ISO float `[M p.15]`. That mixed state is the one to watch: the camera can look fully manual while one value is still chasing the scene. Metering decides what the camera protects. Face Priority sets brightness by faces, which is right for a talking subject and wrong for a street scene where a face fills a corner of the frame. Matrix reads the whole image `[M p.15]`. The manual does not state ISO or shutter ranges.
+
+**Color.** Three layers stack here. Color Mode sets the capture curve: Standard is ready to use, Dolby Vision is an HDR format, and 10-bit I-Log gives wider grading room but needs post-production grading `[M p.14]`. Filters then apply a color profile on top, with an intensity control, except for Leica profiles `[M p.14]`. White Balance is a fixed temperature or automatic `[M p.15]`. Pro mode also exposes saturation, sharpness, and contrast `[M p.14]`. A flat-looking file usually means log, not a fault. A strange-looking file usually means a filter or Beauty Mode, not the sensor.
+
+**Focus and focal length.** AF-C and AF-S carry their usual meanings, continuous and single autofocus. Product Showcase is listed in the manual with no further description `[M p.15]`. Breathing Compensation holds image magnification steady while focus changes, which keeps rack focus looking natural `[M p.15]`. Focal lengths change by tapping the focal length control, a quick push on the Zoom Slider, or a push-and-hold for smooth zoom `[M p.8]`, `[M p.12]`. The manual states a 12x maximum. Current firmware reaches 15x `[B]`. The manual does not state how many fixed focal length steps exist.
+
+**Motion.** The gimbal mode defines how the camera answers your hand. Roll Lock keeps the horizon level and lets pan and tilt follow you, which suits walking. Roll and Tilt Lock also fixes tilt for dolly and pan style shots. FPV follows handle movement in every direction. FPV-V does the same but stays perpendicular to the handle when recentered `[M p.17]`. Follow speed (Slow, Medium, Fast) sets how eagerly it follows, and is only active while recording. Auto Tracking locks onto a subject by joystick, double tap, or drawing a box, and Smart Framing places the subject at a chosen point on a 3x3 grid `[M p.18-19]`. If the subject is lost, people are searched for indefinitely, pets time out after 10 seconds, and anything else after 5 seconds `[M p.19]`.
+
+**Format.** Orientation, aspect ratio, resolution, and frame rate live under a swipe up from the bottom `[M p.13]`. PureVideo is a separate shooting mode for low light, with reduced noise `[M p.16]`. Slow Motion is a high frame rate mode `[M p.16]`. Timelapse is for a stationary camera and TimeShift for hyperlapse while moving `[M p.16]`.
+
+**Sound.** There are three microphones on the body and one on the detachable remote `[S]`. The Audio Settings let you choose the built-in mics or an external device `[M p.13]`. A Mic Pro receiver on a USB-C adapter is detected automatically `[M p.22]`. Mic Pro transmitters can also pair over Bluetooth, and the manual states up to two wireless microphones are supported `[M p.13]`, `[M p.22]`. Two transmitters connecting this way works in practice `[B]`.
+
+**Storage and transfer.** Internal storage is 47 GB, or insert a microSD `[M p.4]`. Move files by the app, by NFC tap and transfer, by USB-C to a phone or computer, or by pulling the card `[M p.23-25]`. Power off before removing the card to avoid corruption `[M p.25]`.
+
+## 6. Why This Camera Earns Its Place
+
+The Luna Ultra's defining feature is that it stabilizes mainly by moving the camera. The manual calls it a three-axis mechanical gimbal with four modes tuned for walking, sports, and creative angles `[M p.17]`. It does not say whether electronic stabilization is also applied. For a shooter who covers everything from racecars to alleyways to family afternoons, that means usable handheld footage from a camera that stays in a pocket, with no rig and no setup time. Quick Capture lets you power on by rotating the screen and be recording almost immediately `[M p.13]`.
+
+It also carries two sensors, so focal length changes between a main lens at 20 mm equivalent and a telephoto at 60 mm equivalent `[S]`. Few cameras this small give you a real second lens. The practical effect is that you can reframe a subject without walking, and the tracking system can hold it while you do `[M p.18-19]`.
+
+The detachable touchscreen remote changes where you can put the camera. It previews at distance, controls shooting, and carries its own microphone `[M p.21-22]`. That makes low placements, high placements, and shots where you are in the frame practical. Combined with the magnetic and 1/4-inch mounting options in your kit, it is the one camera on the shelf designed around being placed rather than held.
+
+It also loses in specific ways, and they matter. It is not waterproof, splashproof, or dustproof `[S]`, and the manual says it is intended for handheld use, not for motorcycling, cycling, or skiing `[M p.36]`. Sudden temperature or humidity swings can fog the inside of the body `[M p.36]`. The sensor is smaller than the G9's, there is no interchangeable lens, and the manual says nothing about raw stills. Against the Hero13 it gives up toughness. Against the GO Ultra it gives up size. Treat it as the grab-and-go camera for stabilized, flexible shooting in dry, moderate conditions, and let the others take the harsher or tinier jobs.
+
+## 7. Recipes
+
+### Recipe 1: Daylight walking shot
+
+**Scene.** Walk and talk down a street, or follow a path, in good light.
+
+**Settings.**
+- Video mode, landscape, 16:9 `[M p.13]`.
+- Gimbal Roll Lock, follow speed Medium `[M p.17]`.
+- Basic mode, Beauty Mode off, no Filter, Standard color `[M p.14]`.
+- Metering Matrix, focus AF-C `[M p.15]`.
+- Resolution and frame rate: choose from the swipe-up menu. Higher resolutions use storage fast, and the internal 47 GB is limited for 8K `[M p.4]`, `[T] ⚠️`.
+
+**Why it works.** Roll Lock keeps the horizon level while letting the camera follow your turns. Medium follow speed is the manual's suggestion for casual walking and everyday shooting `[M p.17]`. Matrix metering protects the whole scene instead of chasing a face.
+
+**What to expect.** Steady footage with a natural horizon. Footage with Beauty Mode and filters off is as close as this camera gets to a neutral baseline.
+
+**What can go wrong.** A bumped right custom button changes the filter mid-walk `[M p.9]`. Rotating the screen to vertical on the Home Page powers the camera off `[M p.5]`. Heavy rain or a storm is a day to leave it in the case `[M p.36]`.
+
+### Recipe 2: Night alley, handheld
+
+**Scene.** A narrow alley with mixed light: streetlights, shop windows, a dark far end.
+
+**Settings.**
+- PureVideo mode, which the manual positions for low light and night with reduced noise `[M p.16]`. A third-party launch note ties PureVideo to 4K at 60 fps `[T] ⚠️`, so confirm the available resolutions on the camera.
+- Pro mode image settings `[M p.14]`. Set White Balance to a fixed temperature if auto drifts between light sources `[M p.15]`.
+- Metering Matrix `[M p.15]`.
+- Gimbal Roll Lock. Follow speed Slow if you are moving carefully, Medium at a normal walking pace `[M p.17]`.
+- Optional: the Black Mist filter, which softens highlights and reduces sharpness `[M p.28]`.
+
+**Why it works.** PureVideo is the camera's purpose-built low-light path. A fixed white balance stops the color from shifting as you pass from one light source to the next. Black Mist spreads bright lights into a glow, which suits streetlights.
+
+**What to expect.** Cleaner shadows than standard video mode, with visible light sources that bloom if the filter is on.
+
+**What can go wrong.** Auto exposure can pump as you walk from dark to bright. If you want to grade later, 10-bit I-Log gives more room `[M p.14]`, but the manual does not state how it behaves in low light, so shoot a test. Coming in from the cold to a warm room can fog the camera, so let it warm up in the cover first `[M p.36]`.
+
+### Recipe 3: Fast subjects, a racecar, a dog, a kid on a bike
+
+**Scene.** Something moving quickly across the frame while you stand still.
+
+**Settings.**
+- Video or Slow Motion mode. Slow Motion uses a high frame rate for overcranked footage `[M p.16]`. Check the swipe-up menu for the real rates.
+- Gimbal follow speed Fast, which the manual suggests for sports and running pets `[M p.17]`.
+- Auto Tracking by drawing a box around the subject, since a car is not a pre-detected human or pet `[M p.18]`.
+- Pro mode: set shutter manually for the motion look you want. An ND filter lets you slow the shutter in bright light without overexposing `[M p.28]`.
+
+**Why it works.** Drawing a box lets the tracker follow arbitrary objects. Fast follow speed keeps the camera from lagging behind a quick subject.
+
+**What to expect.** A tracked subject that stays in the frame while you reposition with the joystick `[M p.18]`.
+
+**What can go wrong.** The tracker gives up on non-human, non-pet subjects after 5 seconds without reacquiring them `[M p.19]`. A subject that disappears behind a fence post and reappears late is gone. Tracking is also limited in rapid movement, obstruction, and very low light `[M p.19]`. **Safety:** the manual says the camera is for handheld use and not for motorcycling, cycling, or skiing `[M p.36]`. Stand beside the road or track, do not mount it to the vehicle.
+
+### Recipe 4: Two-person interview with two Mic Pro transmitters
+
+**Status: partly bench-tested.** Both transmitters pair with the Luna over Bluetooth and connect without issue `[B]`. Channel behavior and range are still to be recorded.
+
+**Scene.** You and another person, each wearing a transmitter, recording dialogue into the Luna.
+
+**Settings.**
+1. On the Luna, swipe down from the top, open Accessories or Wireless Mic, then triple-press the transmitter power button to enter pairing `[M p.23]`.
+2. Repeat for the second transmitter. The Luna supports up to two wireless microphones `[M p.13]`, `[M p.22]`.
+3. Confirm in Audio Settings that the recording device is the external microphone `[M p.13]`.
+4. Clip each transmitter to the speaker, and fit the windshield outdoors.
+
+**What the two manuals say, and why they differ.** The Mic Pro manual says direct Bluetooth to a camera supports one transmitter, and lists the X5, X4 Air, Ace Pro 2, and GO Ultra. It does not name the Luna `[Mic Pro p.24]`. The Luna manual says two `[M p.22]`, and your bench result agrees with the Luna manual. Treat the Mic Pro manual as conservative or older for this camera, and record the firmware on both devices.
+
+**Your kit.** You have two transmitters and no receiver. The Luna Creator Bundle includes only the transmitter `[M p.2]`, and Mic Pro is sold in a transmitter-only package `[Mic Pro p.5]`. Direct Bluetooth is therefore your route, and it works. Without a receiver, the transmitters cannot feed the G9, because the Mic Pro manual's route to a digital camera goes through the receiver and a 3.5mm cable `[Mic Pro p.28]`. For the G9, use the DJI Mic Mini.
+
+**Still to test.**
+1. Do the two voices record to separate channels or to one mix? Record which.
+2. How far apart can the two speakers and the camera be before dropouts?
+3. Does a transmitter keep working when you put the camera in your pocket or on a magnetic mount?
+
+**Backup.** Each transmitter can record internally as a safety backup if the wireless link drops `[Mic Pro p.2]`, `[Mic Pro p.49]`. Clap once at the start to sync the files later. The manual describes automatic start and stop with camera recording only for Insta360 cameras such as the X5 `[Mic Pro p.49]`, so do not assume the Luna triggers it.
+
+**What can go wrong.** A transmitter that is still paired to something else will not show up. Turn off other Bluetooth devices first, and restart the transmitter and the camera if it is missing `[Mic Pro p.25]`.
+
+## 8. Common Mistakes
+
+**"Why did my camera just turn off?"** Rotating the screen to vertical while on the Home Page triggers power-off `[M p.5]`. The screen rotation is wired to power, and the Adaptive Portrait/Landscape setting makes rotation meaningful for capture too `[M p.12]`. Hold the screen steady, or change orientation from the shortcut menu.
+
+**"Where did my footage go?"** Files save to either the 47 GB internal storage or the microSD, depending on the Storage Management setting `[M p.4]`, `[M p.12]`. If you changed the target, files from different sessions land in different places. Check the target before you shoot and after you transfer.
+
+**"Why is my footage flat and gray?"** You probably selected 10-bit I-Log, which captures a wide range and needs grading in post `[M p.14]`. Log footage is supposed to look flat. If you are not grading, use Standard.
+
+**"Why does the look keep changing?"** By default the right custom button switches filters `[M p.9]`, and the camera does not announce it. Beauty Mode also smooths faces in-camera `[M p.14]`. Clear both in the reset ritual, or remap the button in Custom Button Settings.
+
+**"Why did it lose the car?"** For subjects that are not people or pets, the tracker gives up after 5 seconds without finding the subject again `[M p.19]`. It is designed to hold on, not to guess. Keep the subject visible or re-draw the box.
+
+**"Can I mount it on the bike or the car?"** The manual says no. It is intended for handheld filming and not for high-intensity activity such as motorcycling, cycling, or skiing `[M p.36]`. It is also not water-resistant `[M p.35]`. Use the Hero13 for those jobs.
+
+## 9. Advanced Learning Path
+
+1. **Know the baseline.** Run the reset ritual until it takes two minutes. Shoot the QR Color Share poster so you can recall your settings `[M p.19-20]`. *Success:* you can predict what a clip will look like before you press record.
+2. **Gimbal literacy.** Walk the same route four times, once per gimbal mode. *Success:* you can say which mode a clip used just by watching it.
+3. **Manual exposure.** Use Pro mode with a fixed shutter and floating ISO, then fixed everything. Add the ND filter in bright light. *Success:* consistent motion blur across a changing scene.
+4. **Log and grading.** Shoot the same scene in Standard and 10-bit I-Log, then grade the I-Log clip to match. Link your result to the video production standards in `../../../../video`. *Success:* a graded clip you cannot tell from the Standard one, with more headroom.
+5. **Multi-device audio.** Complete Recipe 4's bench test, then add timecode or clap sync with the Mic Pro internal recordings. *Success:* a recorded interview you can edit with no audio dropouts.
+
+## 10. Pairs Well With
+
+**In your kit, with the guide's confidence level:**
+- **Battery Handle** (Creator Bundle) `[M p.26]`. Adds a 1000 mAh battery and a built-in tripod, with a 1/4-inch thread underneath.
+- **1/4-inch Thread Handle** `[M p.27]`. Built-in tripod, standard thread.
+- **Wide-Angle Lens** (Creator Bundle). Field of view to 108 degrees `[M p.28]`.
+- **SmallRig VND, CPL, and 1/4 Black Mist set.** Named for the Luna Ultra on its listing `[T] ⚠️`. Not in the manual. Test fit and check it does not vignette at the wide end of the zoom.
+- **Insta360 Black Mist and ND filters.** The manual lists these as optional `[M p.28]`.
+- **Mic Pro transmitters, two.** Both connect to the Luna over Bluetooth `[B]`. See Recipe 4. For the G9, use the DJI Mic Mini, which you report works well.
+- **Protective Cover.** Stores the Mic Pro with back clip, the wide-angle lens, and a Black Mist filter `[M p.26]`.
+- **Magnetic Mount accessory.** Attaches via the 1/4-inch Thread Handle `[M p.28]`.
+- **Mounts and arms.** Your magic arm clamp kits, Super Clamp, Arca-Swiss adapter, and magnetic stands all use 1/4-inch or magnetic interfaces. Compatibility with the Luna's mounting latch is not documented `[M]`. The camera contains magnets, so keep it away from pacemakers `[M p.37]` and store it away from other magnetic objects `[M p.34]`.
+- **Anker 5K power bank.** See test list item 8.
+
+**Not compatible:** the Insta360 Ring Remote works with the X5 and GO Ultra only `[Ring Remote QSG v1.3]`, and the creator confirms it belongs with the GO Ultra. It will not trigger the Luna. Use the detachable touchscreen remote for that job `[M p.21]`.
+
+**Cross-references.** Audio chain concepts will live in `../../../concepts/` once written. Video production standards are in `../../../../video`.
+
+## Bench log
+
+Results reported by the creator at the camera. Firmware version was not recorded, so every entry is marked unknown until it is.
+
+| Date | Firmware | Result |
+|---|---|---|
+| 2026-11-27 | not recorded | 8K at 30 fps is available. `[B]` |
+| 2026-11-27 | not recorded | Two Mic Pro transmitters connect to the Luna over Bluetooth without issue. `[B]` |
+| 2026-11-27 | not recorded | Zoom range is 1 to 15x on current firmware. Original firmware was 1 to 12x. `[B]` |
+| 2026-11-27 | n/a | The Ring Remote is for the GO Ultra, not the Luna. `[B]` |
+| pending | pending | Reset ritual and defaults. Creator to run at the camera. |

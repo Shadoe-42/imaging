@@ -1,0 +1,37 @@
+# Vendor manuals and documents. Not ours to host or distribute.
+# Keep local copies in devices/<maker>/<device>/ and list them in devices/MANUALS.md.
+*.pdf
+
+# Camera and media files (raw, video, proxy, 360 formats)
+*.mp4
+*.mov
+*.m4v
+*.mkv
+*.insv
+*.insp
+*.lrv
+*.thm
+*.gpr
+*.dng
+*.rw2
+*.raw
+*.arw
+*.nef
+*.cr2
+*.cr3
+
+# Archives and installers
+*.zip
+*.dmg
+
+# Editor, office, and OS leftovers
+.DS_Store
+Thumbs.db
+~$*
+.~lock.*
+*.tmp
+*.bak
+
+# Local scratch
+scratch/
+tmp/
