@@ -38,8 +38,8 @@ Manual v1.1 describes launch firmware. Wherever a later update changes something
 Bench results from the creator are dated in the Bench log at the end of this guide. Items below are either resolved or still waiting.
 
 1. **Zoom ceiling. Resolved.** The manual says 12x `[M p.8]`. The creator reports 1 to 15x on current firmware `[B]`, and the firmware timeline places the change at 1.1.15 `[S]`.
-2. **Resolutions and frame rates. Partly resolved.** 8K at 30 fps is confirmed `[B]`. The rest of the list is not in the manual or the support spec page. Read the full list from the swipe-up menu and record it here.
-3. **Raw stills.** Manual is silent. One review lists raw at about 9 MP `[T] ⚠️`.
+2. **Resolutions and frame rates. Mostly resolved.** 8K at 30 fps, 4K up to 120 fps, and 1080p up to 240 fps are confirmed `[B]`. The rest of the list is not in the manual or the support spec page. Read the full list from the swipe-up menu and record the other modes, including which combinations the gimbal and PureVideo allow.
+3. **Raw stills.** Manual is silent. One review lists raw at about 9 MP `[T] ⚠️`. The creator has seen others measure the cited figures and confirm them, which is secondhand, so the tag stays `[T]` ⚠️ until a raw frame is shot and its size read at the camera.
 4. **Defaults.** The manual does not state the default for Beauty Mode, Filters, gimbal mode, or follow speed.
 5. **Factory reset.** Not documented. The creator will run the reset ritual at the camera and record what Settings offers.
 6. **Two Mic Pro transmitters direct to the Luna. Mostly resolved.** Insta360 lists the Luna as supporting direct Bluetooth with the Mic Pro and dual-mic connection `[S]`, and both transmitters connect without issue `[B]`. The older Mic Pro manual does not name the Luna. Still to record: whether the two voices land on separate channels or a mix, and how the link behaves at distance.
@@ -130,7 +130,9 @@ Get from the box to a stabilized first shot. The camera must be activated throug
 | Focal length, 35mm equivalent | Main 20 mm. Telephoto 60 mm | `[S]` |
 | Minimum focus distance | Main 9 cm. Telephoto 15 cm | `[S]` |
 | Zoom | 1 to 15x since firmware 1.1.15. 1 to 12x on earlier firmware, which the manual describes. Up to 22.5x with the Ultra Telephoto Lens accessory | `[B]`, `[S]`, `[M p.8]` |
-| Max video | 8K at 30 fps `[B]`. 4K up to 120 fps and 1080p up to 240 fps are from coverage | `[B]` / `[T]` ⚠️ for the lower modes |
+| Zoom steps | 1x, 2x, 3x, 6x, 12x, 15x. At the 20 mm main lens that is 20, 40, 60, 120, 240, and 300 mm equivalent (arithmetic from the stated base, not read from the screen). The 3x step is the 60 mm telephoto lens | `[B]` |
+| Zoom steps with Ultra Telephoto Lens | Each step multiplied by 1.5, to 22.5x, which is 450 mm equivalent. The creator confirms the figure but does not own the lens | `[S]`, creator-confirmed, untested |
+| Max video | 8K at 30 fps, 4K up to 120 fps, 1080p up to 240 fps | `[B]` |
 | Shooting modes | Video, PureVideo, Slow Motion, Timelapse, TimeShift, Panorama, Photo | `[M p.16-17]` |
 | Color modes | Standard, Dolby Vision, 10-bit I-Log | `[M p.14]` |
 | Aspect ratios | 16:9, 2.35:1, 1:1 landscape. 9:16, 1:1 portrait. Vertical 4K30 added in 1.1.15 | `[M p.13]`, `[S]` |
@@ -157,7 +159,7 @@ Get from the box to a stabilized first shot. The camera must be activated throug
 
 **Color.** Three layers stack here. Color Mode sets the capture curve: Standard is ready to use, Dolby Vision is an HDR format, and 10-bit I-Log gives wider grading room but needs post-production grading `[M p.14]`. Filters then apply a color profile on top, with an intensity control, except for Leica profiles `[M p.14]`. White Balance is a fixed temperature or automatic `[M p.15]`. Pro mode also exposes saturation, sharpness, and contrast `[M p.14]`. A flat-looking file usually means log, not a fault. Firmware 1.0.283 added an I-Log color preview `[S]`, which helps you judge a log shot on the screen. A strange-looking file usually means a filter or Beauty Mode, not the sensor.
 
-**Focus and focal length.** AF-C and AF-S carry their usual meanings, continuous and single autofocus. Product Showcase is listed in the manual with no further description `[M p.15]`. Breathing Compensation holds image magnification steady while focus changes, which keeps rack focus looking natural `[M p.15]`. Focal lengths change by tapping the focal length control, a quick push on the Zoom Slider, or a push-and-hold for smooth zoom `[M p.8]`, `[M p.12]`. The manual states a 12x maximum. Current firmware reaches 15x `[B]`. The manual does not state how many fixed focal length steps exist. Firmware 1.2.7 added an AF subject frame `[S]`.
+**Focus and focal length.** AF-C and AF-S carry their usual meanings, continuous and single autofocus. Product Showcase is listed in the manual with no further description `[M p.15]`. Breathing Compensation holds image magnification steady while focus changes, which keeps rack focus looking natural `[M p.15]`. Focal lengths change by tapping the focal length control, a quick push on the Zoom Slider, or a push-and-hold for smooth zoom `[M p.8]`, `[M p.12]`. The manual states a 12x maximum. Current firmware reaches 15x `[B]`. The fixed steps are 1x, 2x, 3x, 6x, 12x, and 15x, with the 3x step landing on the 60 mm telephoto lens `[B]`. The manual does not list them. Firmware 1.2.7 added an AF subject frame `[S]`.
 
 **Motion.** The gimbal mode defines how the camera answers your hand. Roll Lock keeps the horizon level and lets pan and tilt follow you, which suits walking. Roll and Tilt Lock also fixes tilt for dolly and pan style shots. FPV follows handle movement in every direction. FPV-V does the same but stays perpendicular to the handle when recentered `[M p.17]`. Follow speed (Slow, Medium, Fast) sets how eagerly it follows, and is only active while recording. Firmware 1.2.7 adds five joystick speed levels and a Beginner Gimbal Mode `[S]`, so treat the manual's three speed options as launch firmware. Auto Tracking locks onto a subject by joystick, double tap, or drawing a box, and Smart Framing places the subject at a chosen point on a 3x3 grid `[M p.18-19]`. If the subject is lost, people are searched for indefinitely, pets time out after 10 seconds, and anything else after 5 seconds `[M p.19]`.
 
@@ -282,7 +284,7 @@ It also loses in specific ways, and they matter. It is not waterproof, splashpro
 - **Battery Handle** (Creator Bundle) `[M p.26]`. Adds a 1000 mAh battery and a built-in tripod, with a 1/4-inch thread underneath.
 - **1/4-inch Thread Handle** `[M p.27]`. Built-in tripod, standard thread.
 - **Wide-Angle Lens** (Creator Bundle). Field of view to 108 degrees `[M p.28]`.
-- **Ultra Telephoto Lens** (not in your kit). Supported since firmware 1.1.15. 1.5x optical, and zoom up to 22.5x with it `[S]`.
+- **Ultra Telephoto Lens** (not in your kit). Supported since firmware 1.1.15. Multiplies each zoom step by 1.5, to 22.5x or 450 mm equivalent `[S]`. The creator confirms the figure, and the lens is still unavailable to buy.
 - **SmallRig VND, CPL, and 1/4 Black Mist set.** Named for the Luna Ultra on its listing `[T] ⚠️`. Not in the manual. Test fit and check it does not vignette at the wide end of the zoom.
 - **Insta360 Black Mist and ND filters.** The manual lists these as optional `[M p.28]`.
 - **Mic Pro transmitters, two.** Both connect to the Luna over Bluetooth `[B]`. See Recipe 4. For the G9, use the DJI Mic Mini, which you report works well.
@@ -302,9 +304,12 @@ Results reported by the creator at the camera. The creator reports current firmw
 | Date | Firmware | Result |
 |---|---|---|
 | 2026-11-27 | current | 8K at 30 fps is available. `[B]` |
+| 2026-11-25 | current (creator typed 2.7, see note) | 4K up to 120 fps and 1080p up to 240 fps are available. Zoom steps are 1x, 2x, 3x, 6x, 12x, and 15x. `[B]` |
 | 2026-11-27 | current | Two Mic Pro transmitters connect to the Luna over Bluetooth without issue. `[B]` |
 | 2026-11-27 | current | Zoom range is 1 to 15x on current firmware. Original firmware was 1 to 12x. `[B]` |
 | 2026-11-27 | n/a | The Ring Remote is for the GO Ultra, not the Luna. `[B]` |
 | 2026-11-27 | n/a | Creator compared the updatemystuff.com firmware tracker with Insta360's release notes and found them matching. `[S]` |
 | 2026-11-27 | current | Insta360's compatibility page lists the Luna Ultra for direct Bluetooth with the Mic Pro transmitter and dual-mic connection. Matches the bench result. `[S]` |
 | pending | pending | Reset ritual and defaults. Creator to run at the camera. |
+
+Note on the 2026-11-25 row: the creator wrote firmware 2.7 for the Luna in chat. The latest Luna firmware on the tracker is 1.2.7 `[S]`, so 2.7 is probably a typo, and 2.7 is the G9's latest. Confirm the number when the version is read from the camera.
