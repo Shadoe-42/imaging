@@ -11,6 +11,8 @@ Wrong specs multiply. One bad number in a guide misleads every reader and every 
 | `[S]` | The maker's website: spec page, support article | Manufacturer source outside the manual. Name the page. |
 | `[T]` ⚠️ | Review, retailer listing, press coverage | Third party. Always carries the warning flag. |
 
+An aggregator page, such as a firmware tracker, starts as `[T]` ⚠️. When the creator checks it against the maker's own notes and records that in the guide, cite its entries as `[S]` and name the aggregator, because the maker's text is the real source.
+
 A claim with no tag is explanation or reasoning, not a fact about the device. Facts get tags.
 
 ## Rules

@@ -4,7 +4,7 @@ maker: Insta360 (Arashi Vision Inc.)
 device_type: gimbal camera
 manual: Luna Ultra User Manual, v1.1 (PDF built June 2026)
 page_offset: printed page = PDF page minus 3
-firmware_documented: unknown. Manual v1.1 matches the original firmware. Creator reports newer firmware changed the zoom range (see Bench log)
+firmware_documented: manual v1.1 matches launch firmware (1.0.x). Latest known firmware is 1.2.7 (Nov 17, 2026). The creator reports the camera runs current firmware as of 2026-11-27 (latest listed: 1.2.7). The exact number has not been read from the camera
 status: draft
 ---
 
@@ -16,19 +16,37 @@ A pocketable camera on a three-axis mechanical gimbal, with two lenses and a det
 
 The manual has **no specification table**. It does not state sensor size, resolutions, frame rates, bitrates, ISO or shutter ranges, or raw support. Specs in this guide come from the manual where it speaks, from Insta360's own support page where it does not `[S]`, and from third-party coverage where neither does `[T] ⚠️`.
 
+## Firmware timeline
+
+Source: the updatemystuff.com firmware tracker for the Luna Ultra. The creator checked it against Insta360's own release notes on 2026-11-27 and found them matching, so entries are tagged `[S]`. The tracker lists 1.1.8, 1.1.12, and 1.1.15 with near-identical notes, so the exact version that introduced each 1.1.x feature is soft.
+
+| Version | Date | Changes that touch this guide |
+|---|---|---|
+| 1.2.7 | Nov 17, 2026 | Leica Portrait Mode, Insta360+ cloud storage, Moments Pro, Beginner Gimbal Mode, saved Beauty settings, five joystick speed levels, AF subject frame, better photo/video switching via a Custom Button |
+| 1.1.22 | Oct 23, 2026 | More stable manual Ultra Telephoto calibration, better microSD compatibility, stability |
+| 1.1.15 | Sep 23, 2026 | Up to 15x zoom, Ultra Telephoto support, Stage Mode, 4K30 vertical video, Quick Capture, video shutter speeds 1/15 s to 1/5 s |
+| 1.0.288 | Jul 24, 2026 | Phone connection stability |
+| 1.0.283 | Jul 18, 2026 | I-Log color preview, POV Head Tracker support when mounted upside down, zoom slider and remote touchscreen improvements, gimbal tracking, image quality |
+| 1.0.47 | Jun 18, 2026 | Image quality, stability |
+
+Companion device: the Mic Pro transmitter. Direct Bluetooth with the Luna requires transmitter firmware v1.0.0.0 or later `[S]`. A third-party tracker lists 2.2.0.4 (Nov 17, 2026) as the latest transmitter firmware `[T]` ⚠️.
+
+Manual v1.1 describes launch firmware. Wherever a later update changes something this guide describes, the passage says so and cites `[S]`. The manual documents Quick Capture `[M p.13]`, and the 1.1.15 notes list it too, so treat the manual's description of it as possibly incomplete.
+
 ## Test list
 
 Bench results from the creator are dated in the Bench log at the end of this guide. Items below are either resolved or still waiting.
 
-1. **Zoom ceiling. Resolved.** The manual says 12x `[M p.8]`. The creator reports current firmware allows 1 to 15x and original firmware allowed 1 to 12x `[B]`. The manual predates the change. Record the firmware version that introduced it.
+1. **Zoom ceiling. Resolved.** The manual says 12x `[M p.8]`. The creator reports 1 to 15x on current firmware `[B]`, and the firmware timeline places the change at 1.1.15 `[S]`.
 2. **Resolutions and frame rates. Partly resolved.** 8K at 30 fps is confirmed `[B]`. The rest of the list is not in the manual or the support spec page. Read the full list from the swipe-up menu and record it here.
 3. **Raw stills.** Manual is silent. One review lists raw at about 9 MP `[T] ⚠️`.
 4. **Defaults.** The manual does not state the default for Beauty Mode, Filters, gimbal mode, or follow speed.
 5. **Factory reset.** Not documented. The creator will run the reset ritual at the camera and record what Settings offers.
-6. **Two Mic Pro transmitters direct to the Luna. Partly resolved.** Both connect over Bluetooth without issue `[B]`. Still to record: whether they land on separate channels or a mix, and how they behave at distance.
-7. **Firmware version.** Not yet recorded. Record it and the date at the next session.
+6. **Two Mic Pro transmitters direct to the Luna. Mostly resolved.** Insta360 lists the Luna as supporting direct Bluetooth with the Mic Pro and dual-mic connection `[S]`, and both transmitters connect without issue `[B]`. The older Mic Pro manual does not name the Luna. Still to record: whether the two voices land on separate channels or a mix, and how the link behaves at distance.
+7. **Firmware version. Mostly resolved.** The creator reports current firmware on the Luna and the Mic Pro transmitters as of 2026-11-27. The latest listed versions are 1.2.7 for the Luna `[S]` and 2.2.0.4 for the transmitter `[T]` ⚠️. Read the exact numbers from the devices and record them.
 8. **Anker 5K power bank.** The camera charges at up to 15 V / 3 A `[M p.5]`. Whether that bank supplies that, and how fast it charges, is untested.
 9. **Built-in audio sync.** Named in the Audio Settings list `[M p.13]` but never explained.
+10. **Baseline State against installed firmware.** Re-run the table on the camera and correct any row that firmware 1.1.15 to 1.2.7 changed: gimbal modes and speeds, Beauty Mode defaults, Custom Button options.
 
 ---
 
@@ -63,6 +81,9 @@ The Luna Ultra shapes the image through a long list of silent settings. Most of 
 | Shooting orientation | Shortcut menu | Landscape, Portrait, or Adaptive. Adaptive means screen rotation changes the capture | not stated | `[M p.12]` |
 | Gimbal mode | Shortcut menu | Roll Lock, Roll and Tilt Lock, FPV, or FPV-V. Changes the feel of every shot | not stated | `[M p.17]` |
 | Gimbal follow speed | Gimbal Mode page | Slow, Medium, or Fast | not stated | `[M p.17]` |
+| Joystick speed levels | Gimbal settings | Five levels since firmware 1.2.7. The manual lists three | not stated | `[S]` |
+| Beginner Gimbal Mode | Gimbal Mode page | Added in 1.2.7. Not in the manual's mode list | not stated | `[S]` |
+| Saved Beauty settings | Image Settings | Added in 1.2.7. A saved value may be active without being visible | not stated | `[S]` |
 | Storage target | Shortcut menu, swipe left | Internal 47 GB or microSD. Decides where files land | not stated | `[M p.4]`, `[M p.12]` |
 | Audio device | Audio Settings | Built-in mics or an external device | not stated | `[M p.13]` |
 | Quick Capture | Shortcut menu | What wakes the camera from off, and which mode it uses | not stated | `[M p.13]` |
@@ -108,11 +129,11 @@ Get from the box to a stabilized first shot. The camera must be activated throug
 | Aperture | Main f/1.8. Telephoto f/2.0. Fixed, no variable aperture | `[S]` |
 | Focal length, 35mm equivalent | Main 20 mm. Telephoto 60 mm | `[S]` |
 | Minimum focus distance | Main 9 cm. Telephoto 15 cm | `[S]` |
-| Zoom | 1 to 15x on current firmware. 1 to 12x on original firmware, which the manual describes | `[B]` / `[M p.8]` |
+| Zoom | 1 to 15x since firmware 1.1.15. 1 to 12x on earlier firmware, which the manual describes. Up to 22.5x with the Ultra Telephoto Lens accessory | `[B]`, `[S]`, `[M p.8]` |
 | Max video | 8K at 30 fps `[B]`. 4K up to 120 fps and 1080p up to 240 fps are from coverage | `[B]` / `[T]` ⚠️ for the lower modes |
 | Shooting modes | Video, PureVideo, Slow Motion, Timelapse, TimeShift, Panorama, Photo | `[M p.16-17]` |
 | Color modes | Standard, Dolby Vision, 10-bit I-Log | `[M p.14]` |
-| Aspect ratios | 16:9, 2.35:1, 1:1 landscape. 9:16, 1:1 portrait | `[M p.13]` |
+| Aspect ratios | 16:9, 2.35:1, 1:1 landscape. 9:16, 1:1 portrait. Vertical 4K30 added in 1.1.15 | `[M p.13]`, `[S]` |
 | Stills | UltraPhoto and 200 MP Scenic Panorama named in the manual. 37 MP and 200 MP figures from coverage | `[M p.16-17]` / `[T]` ⚠️ |
 | Gimbal modes | Roll Lock, Roll and Tilt Lock, FPV, FPV-V | `[M p.17]` |
 | Gimbal controllable range | Pan -57 to 235 deg. Pitch -57 to 120 deg. Roll -50 to 50 deg | `[S]` |
@@ -132,17 +153,17 @@ Get from the box to a stabilized first shot. The camera must be activated throug
 
 ## 5. Essential Parameters
 
-**Exposure.** Basic mode gives you one exposure control. Pro mode adds ISO and shutter speed and lets you mix automatic and manual, for example fixing the shutter for motion rendering while letting ISO float `[M p.15]`. That mixed state is the one to watch: the camera can look fully manual while one value is still chasing the scene. Metering decides what the camera protects. Face Priority sets brightness by faces, which is right for a talking subject and wrong for a street scene where a face fills a corner of the frame. Matrix reads the whole image `[M p.15]`. The manual does not state ISO or shutter ranges.
+**Exposure.** Basic mode gives you one exposure control. Pro mode adds ISO and shutter speed and lets you mix automatic and manual, for example fixing the shutter for motion rendering while letting ISO float `[M p.15]`. That mixed state is the one to watch: the camera can look fully manual while one value is still chasing the scene. Metering decides what the camera protects. Face Priority sets brightness by faces, which is right for a talking subject and wrong for a street scene where a face fills a corner of the frame. Matrix reads the whole image `[M p.15]`. The manual does not state ISO or shutter ranges. Firmware 1.1.15 lists slower video shutter speeds, 1/15 s to 1/5 s `[S]`.
 
-**Color.** Three layers stack here. Color Mode sets the capture curve: Standard is ready to use, Dolby Vision is an HDR format, and 10-bit I-Log gives wider grading room but needs post-production grading `[M p.14]`. Filters then apply a color profile on top, with an intensity control, except for Leica profiles `[M p.14]`. White Balance is a fixed temperature or automatic `[M p.15]`. Pro mode also exposes saturation, sharpness, and contrast `[M p.14]`. A flat-looking file usually means log, not a fault. A strange-looking file usually means a filter or Beauty Mode, not the sensor.
+**Color.** Three layers stack here. Color Mode sets the capture curve: Standard is ready to use, Dolby Vision is an HDR format, and 10-bit I-Log gives wider grading room but needs post-production grading `[M p.14]`. Filters then apply a color profile on top, with an intensity control, except for Leica profiles `[M p.14]`. White Balance is a fixed temperature or automatic `[M p.15]`. Pro mode also exposes saturation, sharpness, and contrast `[M p.14]`. A flat-looking file usually means log, not a fault. Firmware 1.0.283 added an I-Log color preview `[S]`, which helps you judge a log shot on the screen. A strange-looking file usually means a filter or Beauty Mode, not the sensor.
 
-**Focus and focal length.** AF-C and AF-S carry their usual meanings, continuous and single autofocus. Product Showcase is listed in the manual with no further description `[M p.15]`. Breathing Compensation holds image magnification steady while focus changes, which keeps rack focus looking natural `[M p.15]`. Focal lengths change by tapping the focal length control, a quick push on the Zoom Slider, or a push-and-hold for smooth zoom `[M p.8]`, `[M p.12]`. The manual states a 12x maximum. Current firmware reaches 15x `[B]`. The manual does not state how many fixed focal length steps exist.
+**Focus and focal length.** AF-C and AF-S carry their usual meanings, continuous and single autofocus. Product Showcase is listed in the manual with no further description `[M p.15]`. Breathing Compensation holds image magnification steady while focus changes, which keeps rack focus looking natural `[M p.15]`. Focal lengths change by tapping the focal length control, a quick push on the Zoom Slider, or a push-and-hold for smooth zoom `[M p.8]`, `[M p.12]`. The manual states a 12x maximum. Current firmware reaches 15x `[B]`. The manual does not state how many fixed focal length steps exist. Firmware 1.2.7 added an AF subject frame `[S]`.
 
-**Motion.** The gimbal mode defines how the camera answers your hand. Roll Lock keeps the horizon level and lets pan and tilt follow you, which suits walking. Roll and Tilt Lock also fixes tilt for dolly and pan style shots. FPV follows handle movement in every direction. FPV-V does the same but stays perpendicular to the handle when recentered `[M p.17]`. Follow speed (Slow, Medium, Fast) sets how eagerly it follows, and is only active while recording. Auto Tracking locks onto a subject by joystick, double tap, or drawing a box, and Smart Framing places the subject at a chosen point on a 3x3 grid `[M p.18-19]`. If the subject is lost, people are searched for indefinitely, pets time out after 10 seconds, and anything else after 5 seconds `[M p.19]`.
+**Motion.** The gimbal mode defines how the camera answers your hand. Roll Lock keeps the horizon level and lets pan and tilt follow you, which suits walking. Roll and Tilt Lock also fixes tilt for dolly and pan style shots. FPV follows handle movement in every direction. FPV-V does the same but stays perpendicular to the handle when recentered `[M p.17]`. Follow speed (Slow, Medium, Fast) sets how eagerly it follows, and is only active while recording. Firmware 1.2.7 adds five joystick speed levels and a Beginner Gimbal Mode `[S]`, so treat the manual's three speed options as launch firmware. Auto Tracking locks onto a subject by joystick, double tap, or drawing a box, and Smart Framing places the subject at a chosen point on a 3x3 grid `[M p.18-19]`. If the subject is lost, people are searched for indefinitely, pets time out after 10 seconds, and anything else after 5 seconds `[M p.19]`.
 
 **Format.** Orientation, aspect ratio, resolution, and frame rate live under a swipe up from the bottom `[M p.13]`. PureVideo is a separate shooting mode for low light, with reduced noise `[M p.16]`. Slow Motion is a high frame rate mode `[M p.16]`. Timelapse is for a stationary camera and TimeShift for hyperlapse while moving `[M p.16]`.
 
-**Sound.** There are three microphones on the body and one on the detachable remote `[S]`. The Audio Settings let you choose the built-in mics or an external device `[M p.13]`. A Mic Pro receiver on a USB-C adapter is detected automatically `[M p.22]`. Mic Pro transmitters can also pair over Bluetooth, and the manual states up to two wireless microphones are supported `[M p.13]`, `[M p.22]`. Two transmitters connecting this way works in practice `[B]`.
+**Sound.** There are three microphones on the body and one on the detachable remote `[S]`. The Audio Settings let you choose the built-in mics or an external device `[M p.13]`. A Mic Pro receiver on a USB-C adapter is detected automatically `[M p.22]`. Mic Pro transmitters can also pair over Bluetooth, and the manual states up to two wireless microphones are supported `[M p.13]`, `[M p.22]`. Two transmitters connecting this way works in practice `[B]`. Firmware 1.1.15 added Stage Mode, with Stage Audio and Ambient Audio options, which the manual does not cover `[S]`.
 
 **Storage and transfer.** Internal storage is 47 GB, or insert a microSD `[M p.4]`. Move files by the app, by NFC tap and transfer, by USB-C to a phone or computer, or by pulling the card `[M p.23-25]`. Power off before removing the card to avoid corruption `[M p.25]`.
 
@@ -216,11 +237,11 @@ It also loses in specific ways, and they matter. It is not waterproof, splashpro
 
 **Settings.**
 1. On the Luna, swipe down from the top, open Accessories or Wireless Mic, then triple-press the transmitter power button to enter pairing `[M p.23]`.
-2. Repeat for the second transmitter. The Luna supports up to two wireless microphones `[M p.13]`, `[M p.22]`.
+2. Repeat for the second transmitter. The Luna supports up to two wireless microphones `[M p.13]`, `[M p.22]`. Keep both transmitters on the same firmware.
 3. Confirm in Audio Settings that the recording device is the external microphone `[M p.13]`.
 4. Clip each transmitter to the speaker, and fit the windshield outdoors.
 
-**What the two manuals say, and why they differ.** The Mic Pro manual says direct Bluetooth to a camera supports one transmitter, and lists the X5, X4 Air, Ace Pro 2, and GO Ultra. It does not name the Luna `[Mic Pro p.24]`. The Luna manual says two `[M p.22]`, and your bench result agrees with the Luna manual. Treat the Mic Pro manual as conservative or older for this camera, and record the firmware on both devices.
+**What the sources say.** Insta360's compatibility page lists the Luna Ultra with Bluetooth connection supported for the Mic Pro transmitter, requiring transmitter firmware v1.0.0.0 or later `[S]`. The Mic Pro product page says direct transmitter-to-camera audio works with the Luna Ultra and supports dual-mic connection `[S]`. The Luna manual agrees, stating up to two wireless microphones `[M p.22]`. The Mic Pro manual in the folder says direct Bluetooth supports one transmitter and does not name the Luna `[Mic Pro p.24]`, but that manual describes the product as it launched, before Luna support, so treat it as dated for this camera. Your bench result matches the official pages `[B]`.
 
 **Your kit.** You have two transmitters and no receiver. The Luna Creator Bundle includes only the transmitter `[M p.2]`, and Mic Pro is sold in a transmitter-only package `[Mic Pro p.5]`. Direct Bluetooth is therefore your route, and it works. Without a receiver, the transmitters cannot feed the G9, because the Mic Pro manual's route to a digital camera goes through the receiver and a 3.5mm cable `[Mic Pro p.28]`. For the G9, use the DJI Mic Mini.
 
@@ -229,7 +250,7 @@ It also loses in specific ways, and they matter. It is not waterproof, splashpro
 2. How far apart can the two speakers and the camera be before dropouts?
 3. Does a transmitter keep working when you put the camera in your pocket or on a magnetic mount?
 
-**Backup.** Each transmitter can record internally as a safety backup if the wireless link drops `[Mic Pro p.2]`, `[Mic Pro p.49]`. Clap once at the start to sync the files later. The manual describes automatic start and stop with camera recording only for Insta360 cameras such as the X5 `[Mic Pro p.49]`, so do not assume the Luna triggers it.
+**Backup.** Each transmitter can record internally as a safety backup if the wireless link drops `[Mic Pro p.2]`, `[Mic Pro p.49]`. Clap once at the start to sync the files later. A third-party tracker says firmware 1.1.0.7 changed internal recordings to keep only basic timecode and to apply the default processing algorithm `[T]` ⚠️. The manual describes separate original and processed files `[Mic Pro p.50]`, so check which files each of your transmitters actually saves. The manual describes automatic start and stop with camera recording only for Insta360 cameras such as the X5 `[Mic Pro p.49]`, so do not assume the Luna triggers it.
 
 **What can go wrong.** A transmitter that is still paired to something else will not show up. Turn off other Bluetooth devices first, and restart the transmitter and the camera if it is missing `[Mic Pro p.25]`.
 
@@ -239,9 +260,9 @@ It also loses in specific ways, and they matter. It is not waterproof, splashpro
 
 **"Where did my footage go?"** Files save to either the 47 GB internal storage or the microSD, depending on the Storage Management setting `[M p.4]`, `[M p.12]`. If you changed the target, files from different sessions land in different places. Check the target before you shoot and after you transfer.
 
-**"Why is my footage flat and gray?"** You probably selected 10-bit I-Log, which captures a wide range and needs grading in post `[M p.14]`. Log footage is supposed to look flat. If you are not grading, use Standard.
+**"Why is my footage flat and gray?"** You probably selected 10-bit I-Log, which captures a wide range and needs grading in post `[M p.14]`. Log footage is supposed to look flat. If you are not grading, use Standard. Newer firmware previews log with color on the screen `[S]`, but the recorded file still needs grading `[M p.14]`.
 
-**"Why does the look keep changing?"** By default the right custom button switches filters `[M p.9]`, and the camera does not announce it. Beauty Mode also smooths faces in-camera `[M p.14]`. Clear both in the reset ritual, or remap the button in Custom Button Settings.
+**"Why does the look keep changing?"** By default the right custom button switches filters `[M p.9]`, and the camera does not announce it. Beauty Mode also smooths faces in-camera `[M p.14]`. Clear both in the reset ritual, or remap the button in Custom Button Settings. Firmware 1.2.7 can also save Beauty settings `[S]`, so check whether a saved value is active.
 
 **"Why did it lose the car?"** For subjects that are not people or pets, the tracker gives up after 5 seconds without finding the subject again `[M p.19]`. It is designed to hold on, not to guess. Keep the subject visible or re-draw the box.
 
@@ -261,6 +282,7 @@ It also loses in specific ways, and they matter. It is not waterproof, splashpro
 - **Battery Handle** (Creator Bundle) `[M p.26]`. Adds a 1000 mAh battery and a built-in tripod, with a 1/4-inch thread underneath.
 - **1/4-inch Thread Handle** `[M p.27]`. Built-in tripod, standard thread.
 - **Wide-Angle Lens** (Creator Bundle). Field of view to 108 degrees `[M p.28]`.
+- **Ultra Telephoto Lens** (not in your kit). Supported since firmware 1.1.15. 1.5x optical, and zoom up to 22.5x with it `[S]`.
 - **SmallRig VND, CPL, and 1/4 Black Mist set.** Named for the Luna Ultra on its listing `[T] ⚠️`. Not in the manual. Test fit and check it does not vignette at the wide end of the zoom.
 - **Insta360 Black Mist and ND filters.** The manual lists these as optional `[M p.28]`.
 - **Mic Pro transmitters, two.** Both connect to the Luna over Bluetooth `[B]`. See Recipe 4. For the G9, use the DJI Mic Mini, which you report works well.
@@ -275,12 +297,14 @@ It also loses in specific ways, and they matter. It is not waterproof, splashpro
 
 ## Bench log
 
-Results reported by the creator at the camera. Firmware version was not recorded, so every entry is marked unknown until it is.
+Results reported by the creator at the camera. The creator reports current firmware on every device as of 2026-11-27. The exact numbers were not read, so the column says current.
 
 | Date | Firmware | Result |
 |---|---|---|
-| 2026-11-27 | not recorded | 8K at 30 fps is available. `[B]` |
-| 2026-11-27 | not recorded | Two Mic Pro transmitters connect to the Luna over Bluetooth without issue. `[B]` |
-| 2026-11-27 | not recorded | Zoom range is 1 to 15x on current firmware. Original firmware was 1 to 12x. `[B]` |
+| 2026-11-27 | current | 8K at 30 fps is available. `[B]` |
+| 2026-11-27 | current | Two Mic Pro transmitters connect to the Luna over Bluetooth without issue. `[B]` |
+| 2026-11-27 | current | Zoom range is 1 to 15x on current firmware. Original firmware was 1 to 12x. `[B]` |
 | 2026-11-27 | n/a | The Ring Remote is for the GO Ultra, not the Luna. `[B]` |
+| 2026-11-27 | n/a | Creator compared the updatemystuff.com firmware tracker with Insta360's release notes and found them matching. `[S]` |
+| 2026-11-27 | current | Insta360's compatibility page lists the Luna Ultra for direct Bluetooth with the Mic Pro transmitter and dual-mic connection. Matches the bench result. `[S]` |
 | pending | pending | Reset ritual and defaults. Creator to run at the camera. |
