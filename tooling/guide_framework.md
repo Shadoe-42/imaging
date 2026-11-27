@@ -18,7 +18,7 @@ status: draft | reviewed | field-tested
 ---
 ```
 
-Under the header, list **Known gaps** (what the manual does not cover) and **Test list** (items waiting for a bench test). See `verification.md`.
+Under the header, list **Known gaps** (what the manual does not cover) and **Test list** (items waiting for a bench test). See `verification.md`. Word choice follows `terminology.md`.
 
 ## Canonical section order
 

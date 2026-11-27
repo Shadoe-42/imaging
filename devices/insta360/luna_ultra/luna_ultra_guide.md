@@ -241,7 +241,7 @@ It also loses in specific ways, and they matter. It is not waterproof, splashpro
 1. On the Luna, swipe down from the top, open Accessories or Wireless Mic, then triple-press the transmitter power button to enter pairing `[M p.23]`.
 2. Repeat for the second transmitter. The Luna supports up to two wireless microphones `[M p.13]`, `[M p.22]`. Keep both transmitters on the same firmware.
 3. Confirm in Audio Settings that the recording device is the external microphone `[M p.13]`.
-4. Clip each transmitter to the speaker, and fit the windshield outdoors.
+4. Clip each transmitter to the speaker, and fit the deadcat outdoors. Insta360 calls it the Windshield, and one ships with each transmitter `[Mic Pro manual p.18]`.
 
 **What the sources say.** Insta360's compatibility page lists the Luna Ultra with Bluetooth connection supported for the Mic Pro transmitter, requiring transmitter firmware v1.0.0.0 or later `[S]`. The Mic Pro product page says direct transmitter-to-camera audio works with the Luna Ultra and supports dual-mic connection `[S]`. The Luna manual agrees, stating up to two wireless microphones `[M p.22]`. The Mic Pro manual in the folder says direct Bluetooth supports one transmitter and does not name the Luna `[Mic Pro p.24]`, but that manual describes the product as it launched, before Luna support, so treat it as dated for this camera. Your bench result matches the official pages `[B]`.
 

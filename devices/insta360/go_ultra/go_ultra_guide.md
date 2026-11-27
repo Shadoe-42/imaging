@@ -243,7 +243,7 @@ The newer firmware changes its personality. Kira, Auto PureVideo, Pre-recording,
 
 **What can go wrong.** Flicker in the image from Jitter Blur Reduction `[M p.23]`. Auto PureVideo can shift the look mid-clip. Endurance Mode limits the camera to 4K30 in Video mode, so PureVideo may not be available with it on `[M p.21]`.
 
-### Recipe 4: Windshield mount with a Mic Pro transmitter
+### Recipe 4: Car glass mount with a Mic Pro transmitter
 
 **Scene.** A drive, with the camera on a suction cup and a Mic Pro transmitter clipped near the speaker for clean voice. Your GoPro covers the twisty-road driving. This is for a calm drive with talk.
 
