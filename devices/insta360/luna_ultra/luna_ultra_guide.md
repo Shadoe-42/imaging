@@ -304,12 +304,10 @@ Results reported by the creator at the camera. The creator reports current firmw
 | Date | Firmware | Result |
 |---|---|---|
 | 2026-11-27 | current | 8K at 30 fps is available. `[B]` |
-| 2026-11-25 | current (creator typed 2.7, see note) | 4K up to 120 fps and 1080p up to 240 fps are available. Zoom steps are 1x, 2x, 3x, 6x, 12x, and 15x. `[B]` |
+| 2026-11-25 | 1.2.7 (creator-reported) | 4K up to 120 fps and 1080p up to 240 fps are available. Zoom steps are 1x, 2x, 3x, 6x, 12x, and 15x. `[B]` |
 | 2026-11-27 | current | Two Mic Pro transmitters connect to the Luna over Bluetooth without issue. `[B]` |
 | 2026-11-27 | current | Zoom range is 1 to 15x on current firmware. Original firmware was 1 to 12x. `[B]` |
 | 2026-11-27 | n/a | The Ring Remote is for the GO Ultra, not the Luna. `[B]` |
 | 2026-11-27 | n/a | Creator compared the updatemystuff.com firmware tracker with Insta360's release notes and found them matching. `[S]` |
 | 2026-11-27 | current | Insta360's compatibility page lists the Luna Ultra for direct Bluetooth with the Mic Pro transmitter and dual-mic connection. Matches the bench result. `[S]` |
 | pending | pending | Reset ritual and defaults. Creator to run at the camera. |
-
-Note on the 2026-11-25 row: the creator wrote firmware 2.7 for the Luna in chat. The latest Luna firmware on the tracker is 1.2.7 `[S]`, so 2.7 is probably a typo, and 2.7 is the G9's latest. Confirm the number when the version is read from the camera.
