@@ -43,7 +43,7 @@ Source: the updatemystuff.com tracker for the GO Ultra, which links to Insta360'
 
 Wherever a later release changes something the manual describes, the passage says so. Three changes matter most because they alter what a button does: Kira on the Shutter long press and the Q Button, Auto PureVideo, and the 1.2.19 selfie mirroring.
 
-Companion device: the Mic Pro transmitter. A third-party tracker lists 2.2.0.4 (Nov 17, 2026) as its latest firmware `[T]` ⚠️. The creator reports current firmware on the transmitters.
+Companion device: the Mic Pro transmitter. A third-party tracker lists 2.2.0.4 (Nov 17, 2026) as its latest firmware `[T]` ⚠️. The creator reads both transmitters on 2.2.0.4 as of 2026-11-28 `[B]`.
 
 ## Test list
 
