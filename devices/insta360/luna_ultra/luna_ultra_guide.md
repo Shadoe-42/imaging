@@ -4,7 +4,7 @@ maker: Insta360 (Arashi Vision Inc.)
 device_type: gimbal camera
 manual: Luna Ultra User Manual, v1.1 (PDF built June 2026)
 page_offset: printed page = PDF page minus 3
-firmware_documented: manual v1.1 matches launch firmware (1.0.x). Latest known firmware is 1.2.7 (Nov 17, 2026). The creator reports the camera runs current firmware as of 2026-11-27 (latest listed: 1.2.7). The exact number has not been read from the camera
+firmware_documented: manual v1.1 matches launch firmware (1.0.x). Latest known firmware is 1.2.7 (Nov 17, 2026). The Insta360 phone app shows the camera on 1.2.7, read by the creator on 2026-11-28, which matches the latest listed version
 status: draft
 ---
 
@@ -43,7 +43,7 @@ Bench results from the creator are dated in the Bench log at the end of this gui
 4. **Defaults.** The manual does not state the default for Beauty Mode, Filters, gimbal mode, or follow speed.
 5. **Factory reset.** Not documented. The creator will run the reset ritual at the camera and record what Settings offers.
 6. **Two Mic Pro transmitters direct to the Luna. Mostly resolved.** Insta360 lists the Luna as supporting direct Bluetooth with the Mic Pro and dual-mic connection `[S]`, and both transmitters connect without issue `[B]`. The older Mic Pro manual does not name the Luna. Still to record: whether the two voices land on separate channels or a mix, and how the link behaves at distance.
-7. **Firmware version. Mostly resolved.** The creator reports current firmware on the Luna and the Mic Pro transmitters as of 2026-11-27. The latest listed versions are 1.2.7 for the Luna `[S]` and 2.2.0.4 for the transmitter `[T]` ⚠️. Read the exact numbers from the devices and record them.
+7. **Firmware version. Luna resolved, transmitters open.** The Luna is on 1.2.7, as shown in the Insta360 phone app on 2026-11-28 `[B]`, which is the latest listed `[S]`. The creator reports current firmware on the Mic Pro transmitters, whose latest listed version is 2.2.0.4 `[T]` ⚠️. Read the exact transmitter numbers and record them. The app reads the version from the camera's last connection, so it is only as fresh as that connection.
 8. **Anker 5K power bank.** The camera charges at up to 15 V / 3 A `[M p.5]`. Whether that bank supplies that, and how fast it charges, is untested.
 9. **Built-in audio sync.** Named in the Audio Settings list `[M p.13]` but never explained.
 10. **Baseline State against installed firmware.** Re-run the table on the camera and correct any row that firmware 1.1.15 to 1.2.7 changed: gimbal modes and speeds, Beauty Mode defaults, Custom Button options.
@@ -299,7 +299,7 @@ It also loses in specific ways, and they matter. It is not waterproof, splashpro
 
 ## Bench log
 
-Results reported by the creator at the camera. The creator reports current firmware on every device as of 2026-11-27. The exact numbers were not read, so the column says current.
+Results reported by the creator at the camera. The creator reports current firmware on every device as of 2026-11-27. The Luna was read as 1.2.7 on 2026-11-28. Other devices have not been read, so their rows say current.
 
 | Date | Firmware | Result |
 |---|---|---|
@@ -307,6 +307,7 @@ Results reported by the creator at the camera. The creator reports current firmw
 | 2026-11-25 | 1.2.7 (creator-reported) | 4K up to 120 fps and 1080p up to 240 fps are available. Zoom steps are 1x, 2x, 3x, 6x, 12x, and 15x. `[B]` |
 | 2026-11-27 | current | Two Mic Pro transmitters connect to the Luna over Bluetooth without issue. `[B]` |
 | 2026-11-27 | current | Zoom range is 1 to 15x on current firmware. Original firmware was 1 to 12x. `[B]` |
+| 2026-11-28 | 1.2.7 | Firmware read from the Insta360 phone app, which showed the Luna as current. It was the last device connected to the app. `[B]` |
 | 2026-11-27 | n/a | The Ring Remote is for the GO Ultra, not the Luna. `[B]` |
 | 2026-11-27 | n/a | Creator compared the updatemystuff.com firmware tracker with Insta360's release notes and found them matching. `[S]` |
 | 2026-11-27 | current | Insta360's compatibility page lists the Luna Ultra for direct Bluetooth with the Mic Pro transmitter and dual-mic connection. Matches the bench result. `[S]` |
