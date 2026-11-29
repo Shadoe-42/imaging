@@ -39,7 +39,7 @@ Bench results from the creator are dated in the Bench log at the end of this gui
 
 1. **Zoom ceiling. Resolved.** The manual says 12x `[M p.8]`. The creator reports 1 to 15x on current firmware `[B]`, and the firmware timeline places the change at 1.1.15 `[S]`.
 2. **Resolutions and frame rates. Mostly resolved.** 8K at 30 fps, 4K up to 120 fps, and 1080p up to 240 fps are confirmed `[B]`. The rest of the list is not in the manual or the support spec page. Read the full list from the swipe-up menu and record the other modes, including which combinations the gimbal and PureVideo allow.
-3. **Raw stills.** Manual is silent. One review lists raw at about 9 MP `[T] ⚠️`. The creator has seen others measure the cited figures and confirm them, which is secondhand, so the tag stays `[T]` ⚠️ until a raw frame is shot and its size read at the camera.
+3. **Raw stills. Mostly resolved.** The manual is silent. The creator reports the camera shoots DNG raw alongside or instead of JPG when selected, and an UltraPhoto DNG is 7680 x 4320 (about 33 MP) at about 80 MB, the same dimensions as the JPG `[B]`. A regular photo had no raw option to compare `[B]`. That contradicts one review's raw figure of about 9 MP `[T] ⚠️`, so the bench figure stands for UltraPhoto. Still to record: bit depth, and whether a plain photo outside UltraPhoto offers raw.
 4. **Defaults.** The manual does not state the default for Beauty Mode, Filters, gimbal mode, or follow speed.
 5. **Factory reset.** Not documented. The creator will run the reset ritual at the camera and record what Settings offers.
 6. **Two Mic Pro transmitters direct to the Luna. Mostly resolved.** Insta360 lists the Luna as supporting direct Bluetooth with the Mic Pro and dual-mic connection `[S]`, and both transmitters connect without issue `[B]`. The older Mic Pro manual does not name the Luna. Still to record: whether the two voices land on separate channels or a mix, and how the link behaves at distance.
@@ -47,6 +47,11 @@ Bench results from the creator are dated in the Bench log at the end of this gui
 8. **Anker 5K power bank.** The camera charges at up to 15 V / 3 A `[M p.5]`. Whether that bank supplies that, and how fast it charges, is untested.
 9. **Built-in audio sync.** Named in the Audio Settings list `[M p.13]` but never explained.
 10. **Baseline State against installed firmware.** Re-run the table on the camera and correct any row that firmware 1.1.15 to 1.2.7 changed: gimbal modes and speeds, Beauty Mode defaults, Custom Button options.
+
+11. **Panorama mode. Mostly resolved.** The manual names a 360 Panorama and a 200 MP Scenic Panorama `[M p.16]` but not how to choose one. An icon at the middle left of the screen switches between 360 and Scenic `[B]`. The camera builds each one from many small frames while the gimbal head moves, then stitches them. For Scenic, the head steps left, then down in several steps, then slightly right, then down again, repeating for about 6 columns of 4 or 5 steps each (creator's estimate). The 360 uses the same stepping but sweeps a full circle `[B]`. Capture takes under 15 seconds for Scenic and under 30 seconds for the 360, and no seams or ghosting were seen in the riverfront shots `[B]`. All shots were on a monopod with the four-arm base extended `[B]`. Still to record: handheld results, and how the camera handles a moving subject or a stitch it cannot resolve. The outputs are 2:1 even though the camera was set to 16:9, so the aspect setting appears to apply to regular photos only. That is an inference, and untested with another setting.
+12. **UltraPhoto.** Named in the manual but never explained `[M p.16]`. Bench shows 7680 x 4320 at 16:9 for both JPG (about 10 MB) and DNG (about 80 MB), against about 5 MB for a regular photo `[B]`. Still to record: what UltraPhoto does (multi-frame merge, extra resolution, or both), exposure time, and the pixel dimensions of a plain non-UltraPhoto still, which was not read. The review figure of 37 MP does not match the 33 MP bench size, so it may belong to another aspect ratio or mode, which is untested.
+13. **Live Photo.** Confirmed as a 3-second MP4 `[B]`. Still to record: whether a still frame is saved with it, resolution, and whether it carries audio.
+14. **Slow-Mo Live.** A separate gimbal-mode feature `[M p.19]`. Not yet tested.
 
 ---
 
@@ -136,7 +141,10 @@ Get from the box to a stabilized first shot. The camera must be activated throug
 | Shooting modes | Video, PureVideo, Slow Motion, Timelapse, TimeShift, Panorama, Photo | `[M p.16-17]` |
 | Color modes | Standard, Dolby Vision, 10-bit I-Log | `[M p.14]` |
 | Aspect ratios | 16:9, 2.35:1, 1:1 landscape. 9:16, 1:1 portrait. Vertical 4K30 added in 1.1.15 | `[M p.13]`, `[S]` |
-| Stills | UltraPhoto and 200 MP Scenic Panorama named in the manual. 37 MP and 200 MP figures from coverage | `[M p.16-17]` / `[T]` ⚠️ |
+| Stills | UltraPhoto and 200 MP Scenic Panorama named in the manual `[M p.16-17]`. UltraPhoto shoots JPG, and DNG raw when selected, at about 10 MB per JPG and about 80 MB per DNG. UltraPhoto at 16:9 is 7680 x 4320 (about 33 MP) for both JPG and DNG. A plain photo is about 5 MB as JPG, with dimensions not read `[B]`. The 37 MP figure is from coverage and does not match, so it may belong to another aspect ratio or mode, which is untested | `[B]` / `[T]` ⚠️ |
+| Scenic Panorama output | 20224 x 10112 JPG (about 204 MP, 2:1), 72.9 MB in one shot, shot with the camera set to 16:9 | `[B]` |
+| 360 Panorama output | 8000 x 4000 JPG (32 MP, 2:1 equirectangular), about 19 MB. Spins in the Insta360 phone app. Shot with the camera set to 16:9. Opens as a flat, heavily distorted frame in an ordinary viewer | `[B]` |
+| Live Photo output | 3-second MP4. The manual says Live Photos do not support UltraPhoto `[M p.16]` | `[B]` |
 | Gimbal modes | Roll Lock, Roll and Tilt Lock, FPV, FPV-V | `[M p.17]` |
 | Gimbal controllable range | Pan -57 to 235 deg. Pitch -57 to 120 deg. Roll -50 to 50 deg | `[S]` |
 | Gimbal max control speed | 210 deg per second | `[S]` |
@@ -312,4 +320,11 @@ Results reported by the creator at the camera. The creator reports current firmw
 | 2026-11-27 | n/a | The Ring Remote is for the GO Ultra, not the Luna. `[B]` |
 | 2026-11-27 | n/a | Creator compared the updatemystuff.com firmware tracker with Insta360's release notes and found them matching. `[S]` |
 | 2026-11-27 | current | Insta360's compatibility page lists the Luna Ultra for direct Bluetooth with the Mic Pro transmitter and dual-mic connection. Matches the bench result. `[S]` |
+| 2026-11-29 | current | Scenic Panorama: 20224 x 10112 JPG, 72.9 MB. About 204 MP, so the manual's 200 MP figure holds. `[B]` |
+| 2026-11-29 | current | 360 Panorama: 8000 x 4000 JPG, about 19 MB. Spins in the phone app. Flat and heavily distorted in a laptop viewer, as expected for an equirectangular file. `[B]` |
+| 2026-11-29 | current | UltraPhoto: about 10 MB per JPG and about 80 MB per DNG. The camera shoots JPG and DNG when raw is selected. Regular photo is about 5 MB JPG with no raw to compare. `[B]` |
+| 2026-11-29 | current | Live Photo is a 3-second MP4. `[B]` |
+| 2026-11-29 | current | UltraPhoto at 16:9 is 7680 x 4320 for both JPG and DNG. Plain photo dimensions not read. `[B]` |
+| 2026-11-29 | current | Panorama capture is gimbal-driven. Scenic steps left, down 4 or 5 times, slightly right, down again, for about 6 columns, then stitches. The 360 does the same through a full circle. An icon at middle left switches between the two. Creator's estimate of counts. `[B]` |
+| 2026-11-29 | current | Panorama capture time is under 15 s for Scenic and under 30 s for the 360. No seams or ghosting seen in the riverfront shots. All shots were on a monopod with the four-arm base extended. `[B]` |
 | pending | pending | Reset ritual and defaults. Creator to run at the camera. |
