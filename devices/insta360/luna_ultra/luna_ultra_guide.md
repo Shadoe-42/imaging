@@ -40,8 +40,8 @@ Bench results from the creator are dated in the Bench log at the end of this gui
 1. **Zoom ceiling. Resolved.** The manual says 12x `[M p.8]`. The creator reports 1 to 15x on current firmware `[B]`, and the firmware timeline places the change at 1.1.15 `[S]`.
 2. **Resolutions and frame rates. Mostly resolved.** 8K at 30 fps, 4K up to 120 fps, and 1080p up to 240 fps are confirmed `[B]`. The rest of the list is not in the manual or the support spec page. Read the full list from the swipe-up menu and record the other modes, including which combinations the gimbal and PureVideo allow.
 3. **Raw stills. Mostly resolved.** The manual is silent. The creator reports the camera shoots DNG raw alongside or instead of JPG when selected, and an UltraPhoto DNG is 7680 x 4320 (about 33 MP) at about 80 MB, the same dimensions as the JPG `[B]`. A regular photo had no raw option to compare `[B]`. That contradicts one review's raw figure of about 9 MP `[T] ⚠️`, so the bench figure stands for UltraPhoto. Still to record: bit depth, and whether a plain photo outside UltraPhoto offers raw.
-4. **Defaults.** The manual does not state the default for Beauty Mode, Filters, gimbal mode, or follow speed.
-5. **Factory reset.** Not documented. The creator will run the reset ritual at the camera and record what Settings offers.
+4. **Defaults. Resolved.** Every Baseline State row now has a default read after a factory reset on 2026-12-02 `[B]`. Metering reads Face Priority and Focus Mode reads AF-C, both matching the manual's option lists. The creator first misread both icons and corrected them.
+5. **Factory reset. Resolved.** The manual does not document one. It is labeled Factory Reset, at the bottom of the Settings page, and asks for confirmation. It wipes every setting, including the Wireless Mic pairings, so both Mic Pro transmitters must be added again. It does not touch the SD card or the firmware `[B]`.
 6. **Two Mic Pro transmitters direct to the Luna. Mostly resolved.** Insta360 lists the Luna as supporting direct Bluetooth with the Mic Pro and dual-mic connection `[S]`, and both transmitters connect without issue `[B]`. The older Mic Pro manual does not name the Luna. Still to record: whether the two voices land on separate channels or a mix, and how the link behaves at distance.
 7. **Firmware version. Resolved.** The Luna is on 1.2.7, as shown in the Insta360 phone app on 2026-11-28 `[B]`, which is the latest listed `[S]`. Both Mic Pro transmitters are on 2.2.0.4, read by the creator on 2026-11-28 `[B]`, which matches the latest version a third-party tracker lists `[T]` ⚠️. The app reads the Luna's version from its last connection, so that number is only as fresh as that connection.
 8. **Anker 5K power bank.** The camera charges at up to 15 V / 3 A `[M p.5]`. Whether that bank supplies that, and how fast it charges, is untested.
@@ -71,32 +71,34 @@ The Luna Ultra shapes the image through a long list of silent settings. Most of 
 
 | Setting | Where it lives | What it does to the image | Default | Source |
 |---|---|---|---|---|
-| Color Mode | Swipe left from right edge, Pro mode | Standard, Dolby Vision, or 10-bit I-Log. I-Log gives wider grading room but needs post-production grading | not stated | `[M p.14]` |
-| Beauty Mode | Image Settings | In-camera face smoothing and tone adjustment | not stated | `[M p.14]` |
-| Filters | Image Settings; right custom button | Applies a color profile with adjustable intensity. Leica profiles cannot be adjusted | not stated | `[M p.14]` |
-| Right custom button, short press | Custom Button Settings | Switches filters. Easy to press by accident | Switch filters | `[M p.9]` |
-| Left custom button, short press | Custom Button Settings | Flips the gimbal 180 degrees | Flip gimbal | `[M p.8]` |
-| Left custom button, double press | Custom Button Settings | Starts a 360 Panorama | 360 Panorama | `[M p.8]` |
-| Exposure, ISO, shutter | Image Settings, Pro mode | Some parameters can be auto while others are manual, so the camera can be in a mixed state | not stated | `[M p.15]` |
-| Metering | Image Settings | Face Priority sets brightness from faces. Matrix balances the whole frame | not stated | `[M p.15]` |
-| White Balance | Image Settings | Fixed color temperature or auto | not stated | `[M p.15]` |
-| Focus Mode | Image Settings | AF-C, AF-S, or Product Showcase | not stated | `[M p.15]` |
-| Breathing Compensation | Image Settings | Holds image magnification steady while focusing | not stated | `[M p.15]` |
+| Color Mode | Swipe left from right edge, Pro mode | Standard, Dolby Vision, or 10-bit I-Log. I-Log gives wider grading room but needs post-production grading | Auto | `[M p.14]`, `[B]` |
+| Beauty Mode | Image Settings | In-camera face smoothing and tone adjustment | Off | `[M p.14]`, `[B]` |
+| Filters | Image Settings; right custom button | Applies a color profile with adjustable intensity. Leica profiles cannot be adjusted | Off | `[M p.14]`, `[B]` |
+| Right custom button, short press | Custom Button Settings | Switches filters. Easy to press by accident | Switch filters | `[M p.9]`, `[B]` |
+| Left custom button, short press | Custom Button Settings | Flips the gimbal 180 degrees. The Luna's own menu calls it Flip Camera | Flip gimbal | `[M p.8]`, `[B]` |
+| Left custom button, double press | Custom Button Settings | Starts a 360 Panorama | 360 Panorama | `[M p.8]`, `[B]` |
+| Right custom button, double press | Custom Button Settings | Recenters the gimbal | Recenter gimbal | `[B]` |
+| Exposure, ISO, shutter | Image Settings, Pro mode | Some parameters can be auto while others are manual, so the camera can be in a mixed state | Auto, with everything else on auto after a reset | `[M p.15]`, `[B]` |
+| Metering | Image Settings | Face Priority sets brightness from faces. Matrix balances the whole frame. | Face Priority | `[M p.15]`, `[B]` |
+| White Balance | Image Settings | Fixed color temperature or auto | Auto, with everything else on auto after a reset | `[M p.15]`, `[B]` |
+| Focus Mode | Image Settings | AF-C, AF-S, or Product Showcase | AF-C | `[M p.15]`, `[B]` |
+| Breathing Compensation | Image Settings | Holds image magnification steady while focusing | Off | `[M p.15]`, `[B]` |
+| Resolution and frame rate | Swipe up from bottom | Sets detail, file size, and which features are available | 4K at 60 fps | `[B]` |
 | Aspect ratio | Swipe up from bottom | 16:9, 2.35:1, or 1:1 in landscape. 9:16 or 1:1 in portrait | 16:9 / 9:16 | `[M p.13]` |
-| Shooting orientation | Shortcut menu | Landscape, Portrait, or Adaptive. Adaptive means screen rotation changes the capture | not stated | `[M p.12]` |
-| Gimbal mode | Shortcut menu | Roll Lock, Roll and Tilt Lock, FPV, or FPV-V. Changes the feel of every shot | not stated | `[M p.17]` |
-| Gimbal follow speed | Gimbal Mode page | Slow, Medium, or Fast | not stated | `[M p.17]` |
-| Joystick speed levels | Gimbal settings | Five levels since firmware 1.2.7. The manual lists three | not stated | `[S]` |
-| Beginner Gimbal Mode | Gimbal Mode page | Added in 1.2.7. Not in the manual's mode list | not stated | `[S]` |
-| Saved Beauty settings | Image Settings | Added in 1.2.7. A saved value may be active without being visible | not stated | `[S]` |
-| Storage target | Shortcut menu, swipe left | Internal 47 GB or microSD. Decides where files land | not stated | `[M p.4]`, `[M p.12]` |
-| Audio device | Audio Settings | Built-in mics or an external device | not stated | `[M p.13]` |
-| Quick Capture | Shortcut menu | What wakes the camera from off, and which mode it uses | not stated | `[M p.13]` |
+| Shooting orientation | Shortcut menu | Landscape, Portrait, or Adaptive. Adaptive means screen rotation changes the capture | Follows the screen orientation | `[M p.12]`, `[B]` |
+| Gimbal mode | Shortcut menu | Roll Lock, Roll and Tilt Lock, FPV, or FPV-V. Changes the feel of every shot | Beginner Mode, not Roll Lock | `[M p.17]`, `[B]` |
+| Gimbal follow speed | Gimbal Mode page | Slow, Medium, or Fast | Medium | `[M p.17]`, `[B]` |
+| Joystick speed levels | Gimbal settings | Five levels since firmware 1.2.7. The manual lists three | Medium | `[S]`, `[B]` |
+| Beginner Gimbal Mode | Gimbal Mode page | Added in 1.2.7. Not in the manual's mode list. It is the default gimbal mode after a factory reset | On after reset | `[S]`, `[B]` |
+| Saved Beauty settings | Image Settings | Added in 1.2.7. A saved value may be active without being visible | None saved after reset | `[S]`, `[B]` |
+| Storage target | Shortcut menu, swipe left | Internal 47 GB or microSD. Decides where files land | Asks whether to use the card | `[M p.4]`, `[M p.12]`, `[B]` |
+| Audio device | Audio Settings | Built-in mics or an external device | Internal mics | `[M p.13]`, `[B]` |
+| Quick Capture | Shortcut menu | What wakes the camera from off, and which mode it uses | Records video at the default settings | `[M p.13]`, `[B]` |
 | Wide-Angle Lens attached | Physical | Expands field of view to 108 degrees | off | `[M p.28]` |
 | ND or Black Mist filter attached | Physical | Cuts light or softens highlights. Magnetic, so easy to forget | off | `[M p.28]` |
 | Wind Guard clean | Physical | Debris can affect noise reduction | n/a | `[M p.34]` |
 
-The manual documents **no factory reset** `[M]`, and the word "default" appears only for the button assignments and aspect ratios. Do not assume the camera returns to a known state on its own. The creator will check Settings for a reset at the camera and record the result here.
+The manual documents **no factory reset** `[M]`, and the word "default" appears only for the button assignments and aspect ratios. The camera does have one, at the bottom of the Settings page. It wipes every setting, drops the Mic Pro transmitter pairings, and leaves the SD card and firmware alone `[B]`. It asks for confirmation, and returns the camera to out-of-the-box settings with everything on auto at 4K 60 fps `[B]`. Rows marked `[B]` in the Default column were read after a reset.
 
 ### Reset ritual
 
@@ -169,7 +171,7 @@ Get from the box to a stabilized first shot. The camera must be activated throug
 
 **Focus and focal length.** AF-C and AF-S carry their usual meanings, continuous and single autofocus. Product Showcase is listed in the manual with no further description `[M p.15]`. Breathing Compensation holds image magnification steady while focus changes, which keeps rack focus looking natural `[M p.15]`. Focal lengths change by tapping the focal length control, a quick push on the Zoom Slider, or a push-and-hold for smooth zoom `[M p.8]`, `[M p.12]`. The manual states a 12x maximum. Current firmware reaches 15x `[B]`. The fixed steps are 1x, 2x, 3x, 6x, 12x, and 15x, with the 3x step landing on the 60 mm telephoto lens `[B]`. The manual does not list them. Firmware 1.2.7 added an AF subject frame `[S]`.
 
-**Motion.** The gimbal mode defines how the camera answers your hand. Roll Lock keeps the horizon level and lets pan and tilt follow you, which suits walking. Roll and Tilt Lock also fixes tilt for dolly and pan style shots. FPV follows handle movement in every direction. FPV-V does the same but stays perpendicular to the handle when recentered `[M p.17]`. Follow speed (Slow, Medium, Fast) sets how eagerly it follows, and is only active while recording. Firmware 1.2.7 adds five joystick speed levels and a Beginner Gimbal Mode `[S]`, so treat the manual's three speed options as launch firmware. Auto Tracking locks onto a subject by joystick, double tap, or drawing a box, and Smart Framing places the subject at a chosen point on a 3x3 grid `[M p.18-19]`. If the subject is lost, people are searched for indefinitely, pets time out after 10 seconds, and anything else after 5 seconds `[M p.19]`.
+**Motion.** The gimbal mode defines how the camera answers your hand. Roll Lock keeps the horizon level and lets pan and tilt follow you, which suits walking. Roll and Tilt Lock also fixes tilt for dolly and pan style shots. FPV follows handle movement in every direction. FPV-V does the same but stays perpendicular to the handle when recentered `[M p.17]`. Follow speed (Slow, Medium, Fast) sets how eagerly it follows, and is only active while recording. Firmware 1.2.7 adds five joystick speed levels and a Beginner Gimbal Mode `[S]`, so treat the manual's three speed options as launch firmware. Auto Tracking locks onto a subject by joystick, double tap, or drawing a box, and Smart Framing places the subject at a chosen point on a 3x3 grid `[M p.18-19]`. If the subject is lost, people are searched for indefinitely, pets time out after 10 seconds, and anything else after 5 seconds `[M p.19]`. The bench times match: about 10 seconds for animals and 5 seconds, within a tenth, for other subjects `[B]`. Drawing a box and double tapping performed the same by eye. A small subject locks poorly, and by feel it needs to fill roughly 10 to 15 percent of the frame, so zoom in or move closer before locking `[B]`.
 
 **Format.** Orientation, aspect ratio, resolution, and frame rate live under a swipe up from the bottom `[M p.13]`. PureVideo is a separate shooting mode for low light, with reduced noise `[M p.16]`. Slow Motion is a high frame rate mode `[M p.16]`. Timelapse is for a stationary camera and TimeShift for hyperlapse while moving `[M p.16]`.
 
@@ -233,7 +235,7 @@ It also loses in specific ways, and they matter. It is not waterproof, splashpro
 - Auto Tracking by drawing a box around the subject, since a car is not a pre-detected human or pet `[M p.18]`.
 - Pro mode: set shutter manually for the motion look you want. An ND filter lets you slow the shutter in bright light without overexposing `[M p.28]`.
 
-**Why it works.** Drawing a box lets the tracker follow arbitrary objects. Fast follow speed keeps the camera from lagging behind a quick subject.
+**Why it works.** Drawing a box lets the tracker follow arbitrary objects. Double tap performed the same by eye on the bench, so use whichever is quicker `[B]`. Keep the subject at roughly 10 to 15 percent of the frame or larger, because smaller subjects lock poorly `[B]`. Fast follow speed keeps the camera from lagging behind a quick subject.
 
 **What to expect.** A tracked subject that stays in the frame while you reposition with the joystick `[M p.18]`.
 
@@ -249,7 +251,8 @@ It also loses in specific ways, and they matter. It is not waterproof, splashpro
 1. On the Luna, swipe down from the top, open Accessories or Wireless Mic, then triple-press the transmitter power button to enter pairing `[M p.23]`.
 2. Repeat for the second transmitter. The Luna supports up to two wireless microphones `[M p.13]`, `[M p.22]`. Keep both transmitters on the same firmware.
 3. Confirm in Audio Settings that the recording device is the external microphone `[M p.13]`.
-4. Clip each transmitter to the speaker, and fit the deadcat outdoors. Insta360 calls it the Windshield, and one ships with each transmitter `[Mic Pro manual p.18]`.
+4. After a factory reset, repeat steps 1 and 2, because the reset drops the transmitter pairings `[B]`.
+5. Clip each transmitter to the speaker, and fit the deadcat outdoors. Insta360 calls it the Windshield, and one ships with each transmitter `[Mic Pro manual p.18]`.
 
 **What the sources say.** Insta360's compatibility page lists the Luna Ultra with Bluetooth connection supported for the Mic Pro transmitter, requiring transmitter firmware v1.0.0.0 or later `[S]`. The Mic Pro product page says direct transmitter-to-camera audio works with the Luna Ultra and supports dual-mic connection `[S]`. The Luna manual agrees, stating up to two wireless microphones `[M p.22]`. The Mic Pro manual in the folder says direct Bluetooth supports one transmitter and does not name the Luna `[Mic Pro p.24]`, but that manual describes the product as it launched, before Luna support, so treat it as dated for this camera. Your bench result matches the official pages `[B]`.
 
@@ -327,4 +330,7 @@ Results reported by the creator at the camera. The creator reports current firmw
 | 2026-11-29 | current | UltraPhoto at 16:9 is 7680 x 4320 for both JPG and DNG. Plain photo dimensions not read. `[B]` |
 | 2026-11-29 | current | Panorama capture is gimbal-driven. Scenic steps left, down 4 or 5 times, slightly right, down again, for about 6 columns, then stitches. The 360 does the same through a full circle. An icon at middle left switches between the two. Creator's estimate of counts. `[B]` |
 | 2026-11-29 | current | Panorama capture time is under 15 s for Scenic and under 30 s for the 360. No seams or ghosting seen in the riverfront shots. All shots were on a monopod with the four-arm base extended. `[B]` |
-| pending | pending | Reset ritual and defaults. Creator to run at the camera. |
+| 2026-12-02 | current | The Luna has a factory reset, absent from the manual, at the bottom of the Settings page. It wipes every setting, including the Mic Pro transmitter pairings, which must be added again. It does not touch the SD card or firmware. `[B]` |
+| 2026-12-02 | current | Drawn-box lock and double-tap lock performed the same by eye. Small subjects lock with more difficulty, and the creator's feel is that a subject needs to fill about 10 to 15 percent of the frame. Estimate by feel, not measured. `[B]` |
+| 2026-12-02 | current | Auto Tracking gives up on a lost subject after about 5 seconds for non-human, non-animal subjects (measured within a tenth of a second) and about 10 seconds for animals. This matches the manual. `[B]` |
+| 2026-12-02 | current | Factory Reset is labeled so, asks for confirmation, and returns the out-of-box state: everything auto, 4K 60 fps, Face Priority metering, AF-C focus, breathing compensation off, Adaptive orientation, internal mics, Quick Capture records video at default settings, the camera asks whether to use the card, gimbal Beginner Mode at Medium speed, Beauty Mode off, Filters off, Color Mode Auto. Custom buttons: left single Flip Camera, left double Enter 360 Pano, right single Switch Filter, right double Recenter gimbal. Joystick speed is Medium. `[B]` |
