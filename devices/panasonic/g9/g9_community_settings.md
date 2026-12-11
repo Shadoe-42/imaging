@@ -47,7 +47,7 @@ Agreement key: **Agree** means two or more independent sources say the same. **S
 | Stabilizer | On | Agree | Rec > Stabilizer `[M p.145]` | S3 (G9 II) |
 | White balance | Auto to start | One source | White balance control | S3 (G9 II) |
 | High Resolution Mode | Tripod only, still subjects only. Eight exposures merge into one 80 MP file (10368 x 7776) | Agree | Rec > High Resolution Mode `[M p.196]` | S16, S17, S18, S20, S21 |
-| Custom slots | Build C1, C2, and C3 as saved starting points | Agree | Setup > Cust.Set Mem. `[M p.86]` | S2, S6, S8 |
+| Custom slots | Build C1, C2, and C3 as saved starting points | Agree | Setup > Cust.Set Mem. `[M p.85]` | S2, S6, S8 |
 
 ### Video
 
@@ -66,7 +66,7 @@ Agreement key: **Agree** means two or more independent sources say the same. **S
 
 ## 2. Family defaults: C1 (general) and C2 (moving subjects)
 
-Built from the community picks above, plus choices made for a child holding the camera. Rows marked **ours** are judgement calls, not community advice. Save the finished set to a custom slot with Setup > Cust.Set Mem. `[M p.86]`. The mode dial then recalls it, and the saved values return after you change them temporarily `[M p.86]`.
+Built from the community picks above, plus choices made for a child holding the camera. Rows marked **ours** are judgement calls, not community advice. Save the finished set to a custom slot with Setup > Cust.Set Mem. `[M p.85]`. The mode dial then recalls it, and the saved values return after you change them temporarily `[M p.86]`.
 
 | Setting | Value | Why | Basis |
 |---|---|---|---|
@@ -135,6 +135,25 @@ What the guidebook says about why, in short:
 | HLG | Complicated for standard video `[S7]`. Good dynamic range `[S8]` | Skip it unless you grade for HDR |
 | ISO 100 | A real low-gain setting `[S22]`, `[S23]`. Panasonic lists it as extended `[M p.206]` | Use it in good light and compare against 200 |
 
+## 5. First-time setup: saving C1 and C2
+
+Do this once, with an adult holding the camera. The kids then touch only the mode dial. The steps follow the manual `[M p.85]`, `[M p.86]`. The manual text shows some menu labels as icons, so the exact wording on the screen is a test item.
+
+1. **Set up C1.** Put the camera in the C1 settings from section 2, starting with the mode dial on A. The manual says to choose the recording mode and the menu settings before saving `[M p.85]`. The menu locations are in the section 1 tables.
+2. **Save it.** Go to MENU > Setup > Cust.Set Mem. and choose the custom set that will hold C1 `[M p.85]`. The manual says up to five sets can be registered, and shows C3 as a group of sub-slots such as C3-1, which you pick from the Custom Mode menu `[M p.85]`, `[M p.86]`. Which set maps to C1 and which to C2 is a test item.
+3. **Set up and save C2.** Change the camera to the C2 settings from section 2, add the physical controls below, and register into a second custom set the same way.
+4. **Check both.** Turn the mode dial to C1, then to C2, and read the screen for the values you expect.
+5. **Change a slot later.** Set the camera the way you want it and register over the old set. Changes made while the dial sits on C1 or C2 do not stick, and the saved values return `[M p.86]`.
+
+**Not saved by a custom set `[M p.85]`.** From the Custom menu: Menu Guide, Face Recog. data, and the Profile Setup setting. From the Setup menu: everything except Night Mode. From the Playback menu: Rotate Disp., Picture Sort, and Delete Confirmation. Anything you rely on in those places has to be set by hand.
+
+**Physical controls.** The focus mode lever and the drive mode dial are hardware, not menu items `[M p.87]`, `[M p.114]`. The manual pages read do not say whether a custom set stores them. Until test list item 8 settles it, treat these as steps for a person: C1 wants the lever on AFS/AFF, and C2 wants the lever on AFC and the drive dial on burst.
+
+**Kid card (draft, ours).** Three lines for the camera bag:
+- Dial on C1 for anything.
+- Dial on C2 when someone is running. Also flip the focus lever to AFC and turn the drive dial to burst.
+- Look at the picture, then try again. Every setting is saved in the camera.
+
 ## Test list
 
 1. **i.Dynamic and raw.** Shoot the same scene with i.Dynamic off and on, in raw only. Compare the files in the raw developer.
@@ -144,6 +163,7 @@ What the guidebook says about why, in short:
 5. **Kit lens aperture.** Confirm the 45-150 mm maximum aperture at both ends of the zoom.
 6. **Check the AF Custom Setting values on the camera.** The guidebook's definition pages confirm Sets 1 to 3 and the minus 2 to plus 2 slider. Open the G9 menu, confirm Set 1 reads 0, 0, and +1, and record the exact menu labels, because the guidebook is a 2018 edition. Also confirm whether the sets act in AFS and AFF or only in AFC, which the guidebook does not say in the pages read.
 7. **The family defaults.** Have each kid shoot a day with C1, and a day of moving subjects with C2, and record what went wrong. Check whether the 1/500 minimum shutter in C2 is too slow or too fast.
+8. **What a custom set stores.** After saving C2, flip the focus lever to AFS/AFF and the drive dial to single, then turn the mode dial away and back to C2. Record whether either control comes back on its own. Also record which saved set maps to C1 and C2 and the exact menu labels on the screen.
 
 ## Sources
 
