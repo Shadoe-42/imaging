@@ -12,6 +12,8 @@ status: draft
 
 A Micro Four Thirds mirrorless camera built for stills and fast action, with a 20 MP sensor, in-body stabilization, 6K and 4K burst capture, and two card slots. This guide covers the camera as the creator uses it: manual mode, raw files, fast subjects, and low light. Page references like `[M p.187]` use the advanced manual's page numbers. Source tags are defined in `../../../tooling/verification.md`, and word choices follow `../../../tooling/terminology.md`.
 
+A companion file, `g9_community_settings.md`, holds what experienced shooters recommend, a glance table, and a saved family default for a custom slot.
+
 ## Known gaps
 
 The manuals describe a launch-era camera plus firmware chapters up to 2.5. Four gaps matter:

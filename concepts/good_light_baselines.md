@@ -48,7 +48,9 @@ The general principles below are the common practice among working shooters. The
 
 **Check your exposure with the histogram.** The screen can look brighter than the file `[M F-6]`. Pull the exposure down until the right edge of the histogram stops touching the wall.
 
-**Note on 3:2 and raw.** The guide records raw as always 4:3 `[M p.187]`. If that holds, the 3:2 setting frames your composition and crops the JPEG, while the raw file still holds the full 4:3 sensor area. That would make the extra top and bottom a free margin for straightening. Unverified. See test list item 1.
+**Note on 3:2 and raw.** The manual states that raw images are always recorded at 4:3 (5184 x 3888), and that playback of a raw shows grey bands for the aspect ratio chosen at capture `[M p.187]`. So the 3:2 setting frames your composition and crops the JPEG, while the raw file keeps the full 4:3 sensor area. That makes the extra top and bottom a free margin for straightening. Opening one raw in the raw developer would confirm it. See test list item 1.
+
+**More G9 settings.** Community-recommended values, and a saved family default, are in `../devices/panasonic/g9/g9_community_settings.md`. One finding there changes this table: measurements suggest ISO 100 is a real low-gain setting and is usable in good light, so treat it as an option, not a penalty.
 
 ### Insta360 Luna Ultra, video
 
@@ -115,7 +117,7 @@ Set every camera to the same frame rate, the same shutter angle, and the same fi
 
 ## Test list
 
-1. **G9 raw crop.** Shoot a raw file with the camera set to 3:2, open it in the raw developer, and record the pixel size and whether the 4:3 area is present.
+1. **G9 raw crop.** The manual says raw is always 4:3 `[M p.187]`. Open one raw shot at 3:2 in the raw developer and confirm the pixel size of 5184 x 3888.
 2. **Luna Ultra I-Log exposure.** Shoot a grey card at several exposures in I-Log and read the code values. Record which exposure puts the card near code 432, and whether a brighter exposure is cleaner in the shadows.
 3. **GO Ultra manual controls.** Open Pro or manual settings and record what ISO and shutter ranges the camera offers, with firmware version.
 4. **HERO13 ND.** Check for a compatible ND filter set for the HERO13, and shoot the same scene with and without it at 1/(2 x fps). Page numbers for the HERO13 rows were read from the PDF text, so confirm them against the printed pages.

@@ -71,6 +71,8 @@ Dynamic range is the span between the brightest tone a camera keeps and the dark
 | iPhone 15 Pro Max | not published as a figure | Apple names Smart HDR 5 and Dolby Vision HDR only | Apple `[S]` |
 | iPhone 18 Pro Max | not published as a figure | not applicable | Apple `[S]` |
 
+The same lab-style test (W12) also reports the G9 at about 10.1 stops at ISO 400, about 10.3 at ISO 1600, about 10.2 at ISO 3200, and below 10 stops from ISO 6400 upward `[T]` ⚠️. If that holds, dynamic range barely falls until ISO 6400, which is why a cap of ISO 3200 on Auto ISO is a safe community habit. A separate forum analysis finds ISO 100 about 0.1 EV above ISO 200 on this camera `[T]` ⚠️. That analysis is cited as S22 in `../devices/panasonic/g9/g9_community_settings.md`.
+
 The two G9 numbers conflict, and both stay, because they measure different things. A normalized measure scales every camera to the same print size, which flatters a camera with many pixels. A noise-threshold test is stricter. For a shooter, the practical reading is "about 10 to 13 stops, and the lower end is the safer planning figure". That sentence is interpretation, not a measurement.
 
 **What the I-Log white paper does state.** Insta360's I-Log curve places 18 percent scene reflectance (middle grey) at 10-bit code 432, and places 2200 percent at code 1023, the top of the scale `[Insta360 I-Log White Paper p.3]`. The distance from middle grey to the top of the curve is log base 2 of 2200 divided by 18, which is about 6.9 stops. That is headroom above middle grey inside the curve, not the sensor's dynamic range, and the two should not be confused.
