@@ -19,5 +19,7 @@ Page references in the guides use the printed page numbers of the exact files be
 | `panasonic/g9/` | `DCG9_Advanced_Manual_ENG.pdf` | not recorded | not yet written |
 | `panasonic/g9/` | `DCG9_6K_4K_ENG_ESP.pdf` | not recorded | not yet written |
 | `dji/mic_mini/` | `Mic_Mini_QSG1V2.pdf` | quick start only | not yet written |
+| `apple/iphone_15_pro_max/` | not yet added | not recorded | `iphone_15_pro_max_guide.md` (stub) |
+| `apple/iphone_18_pro_max/` | not yet added | not recorded | `iphone_18_pro_max_guide.md` (stub) |
 
 Get replacements from each maker's official support or download page, never from mirror sites.

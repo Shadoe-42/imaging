@@ -24,6 +24,7 @@ A claim with no tag is explanation or reasoning, not a fact about the device. Fa
 5. **Flag these when not verified:** resolutions, frame rates, bit depths, battery figures, compatibility claims (which camera works with which accessory), timing and range figures, and anything that says "supports up to".
 6. **Safe without a tag:** how exposure works, why log footage looks flat, general principles. If a general principle is wrong it will be caught in review, but it does not need a page reference.
 7. **Test list.** Every guide ends its header with a short list of items that need a bench test. A bench test result moves a claim to `[B]` and records the date and firmware.
+8. **Web sources need a citation.** A web source is acceptable when it can be traced later. Cite it in the file's own Sources table with a short reference, the full URL, the date it was read, and what it supports. Tag the claim `[S]` for a maker page or `[T]` ⚠️ for anything else, and name the reference. If the page is a stored or cached copy, say so in the Retrieved column.
 
 ## Warning flag format
 
