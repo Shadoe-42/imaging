@@ -100,14 +100,14 @@ Panasonic's own recipe for children running in a park, in the second custom slot
 | Minimum shutter | 1/500 | Running children need a faster shutter than the 1/250 in C1 | **ours** `[M p.194]` |
 | Focus | Lever on AFC | Panasonic picks continuous focus for children in motion | S25 PDF p.13, `[M p.87]` |
 | AF mode | Face/Eye Detection, with animal detection on | Panasonic's Scene 1 setting | S25 PDF p.13, `[M p.351]`, `[M p.343]` |
-| AF Custom Setting | Set 1. Sensitivity 0, area switching sensitivity 0, moving object prediction +1 | Panasonic's Scene 1 values | S25 PDF p.13, `[M p.90]` |
+| AF Custom Setting | Set 1. Sensitivity 0, area switching sensitivity 0, moving object prediction +1. The guidebook calls this the camera's default, so check that nobody changed it | Panasonic's Scene 1 values | S25 PDF p.5 and p.13, `[M p.90]` |
 | Drive | High speed burst | Panasonic's Scene 1 setting. A burst fills the card faster, so expect more culling | S25 PDF p.13, `[M p.115]` |
 
 C1 uses the AFS/AFF lever on AFF with single shot, a community pick for general use. C2 uses Panasonic's recipe for moving kids. The two disagree on focus mode, and that is deliberate: each fits its own job.
 
 ## 3. Panasonic's AF recipes by scene
 
-From the maker's AF Guidebook for the GH5, GH5S, and G9 `[S]`, source S25. Read from the scene pages on 2026-12-11. "Moving object prediction" is the guidebook's name for the setting that predicts where a moving subject goes next. Sets 1 to 4 are the AF Custom Setting presets `[M p.90]`. Scenes 5 to 7 name no custom set, so the three sensitivity values are entered by hand.
+From the maker's AF Guidebook for the GH5, GH5S, and G9 `[S]`, source S25. Read from the scene pages on 2026-12-11. "Moving object prediction" is the guidebook's name for the setting that predicts where a moving subject goes next. Sets 1 to 4 are the AF Custom Setting presets `[M p.90]`. Scenes 5 to 7 name no custom set, so the three sensitivity values are entered by hand. Each value is set on a slider from minus 2 (Locked On) to plus 2 (Responsive), and the DISP button resets the set `[S25 PDF p.9]`. Sets 1 to 3 were confirmed on their definition pages (PDF pages 5 to 7). Set 4's definition page (PDF p.8) was only partly read, so its values rest on the scene page.
 
 | Scene | PDF page | Focus | AF area | Burst | Custom set | Sensitivity | Area switching | Moving object prediction |
 |---|---|---|---|---|---|---|---|---|
@@ -120,7 +120,7 @@ From the maker's AF Guidebook for the GH5, GH5S, and G9 `[S]`, source S25. Read 
 | 7 Low light | 18 | AFS | 1 Area, middle | Single | none | 0 | 0 | +1 |
 
 What the guidebook says about why, in short:
-- **Set 1:** accurate tracking of varied moving subjects, including running and jumping children.
+- **Set 1:** the basic setting with high versatility. The guidebook calls it the camera's default and recommends it for most moving-subject scenes. Typical subjects listed are children, ballet, horseback riding, and bicycles `[S25 PDF p.5]`.
 - **Set 2:** a higher sensitivity holds a subject that moves in one direction. Widen the area or return sensitivity to 0 for handheld work.
 - **Set 3:** a lower sensitivity stops the camera from refocusing when another player blocks the subject.
 - **Set 4:** area switching at +1 follows a subject that changes speed and direction.
@@ -142,7 +142,7 @@ What the guidebook says about why, in short:
 3. **High Resolution Mode and raw.** The manual says Quality is unavailable while High Resolution Mode is set `[M p.187]`. One review says a regular raw can be saved alongside `[S18]`. Confirm which is true, and note the output file size.
 4. **Cust.Set Mem. steps.** Walk through saving C1 and record the exact menu labels, because the manual shows icons in place of some labels.
 5. **Kit lens aperture.** Confirm the 45-150 mm maximum aperture at both ends of the zoom.
-6. **Finish the AF Guidebook.** Section 3 records the scene pages. Still unread are the AF Custom Setting definition pages (the guide's own pages 5 to 8). Confirm that Sets 1 to 4 in the G9's menu hold the values the scene pages assume.
+6. **Check the AF Custom Setting values on the camera.** The guidebook's definition pages confirm Sets 1 to 3 and the minus 2 to plus 2 slider. Open the G9 menu, confirm Set 1 reads 0, 0, and +1, and record the exact menu labels, because the guidebook is a 2018 edition. Also confirm whether the sets act in AFS and AFF or only in AFC, which the guidebook does not say in the pages read.
 7. **The family defaults.** Have each kid shoot a day with C1, and a day of moving subjects with C2, and record what went wrong. Check whether the 1/500 minimum shutter in C2 is too slow or too fast.
 
 ## Sources
@@ -173,7 +173,7 @@ Reference numbers S4 and S19 are unused. Retrieved 2026-12-11 as search excerpts
 | S22 | DPReview forum, How reliable are Photons to Photo data, G9 against Canon 6D II | https://www.dpreview.com/forums/post/67798905 | not stated | ISO 100 dynamic range about 0.1 EV above ISO 200 |
 | S23 | DPReview forum, G9 II dynamic range against the original G9 | https://www.dpreview.com/forums/thread/4771660 | not stated | analogue gain at ISO 100 about half that at ISO 200 |
 | S24 | Panasonic Australia, LUMIX AF page `[S]` | https://www.panasonic.com/au/consumer/lumix-cameras-lenses/technologies/af.html | not stated | where the AF Guidebook PDF is listed, under the GH5, GH5S, and G9 heading |
-| S25 | Panasonic, LUMIX AF Guidebook for GH5, GH5S, and G9, PDF `[S]` | https://www.panasonic.com/content/dam/common/Global/Learn-More/lumix-af-guidebook/LUMIX_AF_Guidebook_1809.pdf | filename suggests September 2018 | scene recipes in section 3. 39 pages, 24.4 MB. Opened by the creator and read from the scene pages (PDF pages 13 to 18) on 2026-12-11. Not downloaded to disk |
+| S25 | Panasonic, LUMIX AF Guidebook for GH5, GH5S, and G9, PDF `[S]` | https://www.panasonic.com/content/dam/common/Global/Learn-More/lumix-af-guidebook/LUMIX_AF_Guidebook_1809.pdf | filename suggests September 2018 | scene recipes in section 3. 39 pages, 24.4 MB. Opened by the creator and read from the scene pages (PDF pages 13 to 18) and the set definition pages (PDF pages 5 to 9) on 2026-12-11. Not downloaded to disk |
 
 ## Bench log
 
