@@ -108,7 +108,9 @@ Run in this order before a shoot that matters:
 2. **Shortcut menu** (swipe down from top). Storage Management, Shooting Orientation, Gimbal Mode and follow speed, Audio Settings, Wireless Mic, Custom Button Settings, Quick Capture.
 3. **Image Settings** (swipe left from right edge). Basic or Pro. Beauty Mode off. Filter off unless intended. Color Mode on purpose. White Balance. Metering. Focus Mode.
 4. **Shooting specs** (swipe up from bottom). Orientation, aspect ratio, resolution, frame rate.
-5. **Archive the look.** Shoot a short clip, then use QR Color Share to save the parameters as a poster `[M p.19-20]`. That is the closest thing the manual offers to saving a baseline, and it also lets you recall the exact settings of a shot you liked.
+5. **Shoot a short test clip.** Confirm the look matches what you expect before the real shoot.
+
+The manual also describes QR Color Share, which turns a shot's image parameters into a poster QR code that another camera can scan `[M p.19-20]`. It is not tested here and this guide does not rely on it.
 
 ## 3. Quick Start
 
@@ -283,7 +285,7 @@ It also loses in specific ways, and they matter. It is not waterproof, splashpro
 
 ## 9. Advanced Learning Path
 
-1. **Know the baseline.** Run the reset ritual until it takes two minutes. Shoot the QR Color Share poster so you can recall your settings `[M p.19-20]`. *Success:* you can predict what a clip will look like before you press record.
+1. **Know the baseline.** Run the reset ritual until it takes two minutes. Shoot a short test clip to confirm. *Success:* you can predict what a clip will look like before you press record.
 2. **Gimbal literacy.** Walk the same route four times, once per gimbal mode. *Success:* you can say which mode a clip used just by watching it.
 3. **Manual exposure.** Use Pro mode with a fixed shutter and floating ISO, then fixed everything. Add the ND filter in bright light. *Success:* consistent motion blur across a changing scene.
 4. **Log and grading.** Shoot the same scene in Standard and 10-bit I-Log, then grade the I-Log clip to match. Link your result to the video production standards in `../../../../video`. *Success:* a graded clip you cannot tell from the Standard one, with more headroom.
